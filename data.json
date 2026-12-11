@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:29:31+00:00",
+ "generated_at": "2026-12-11T04:23:28+00:00",
  "window_days": 45,
  "sources": [
   {
@@ -12,13 +12,13 @@
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "rounds": 3
+   "rounds": 0
   },
   {
    "source": "Crunchbase News",
    "ok": true,
-   "items": 7,
-   "rounds": 2
+   "items": 5,
+   "rounds": 1
   },
   {
    "source": "VentureBeat AI",
@@ -42,29 +42,226 @@
   {
    "source": "Google News: AI Series A",
    "ok": true,
-   "items": 77,
-   "rounds": 61
+   "items": 80,
+   "rounds": 65
   },
   {
    "source": "Google News: AI Series B",
    "ok": true,
-   "items": 50,
-   "rounds": 27
+   "items": 52,
+   "rounds": 28
   },
   {
    "source": "Google News: AI seed round",
    "ok": true,
-   "items": 74,
-   "rounds": 59
+   "items": 65,
+   "rounds": 55
   },
   {
    "source": "Google News: AI Series C+",
    "ok": true,
-   "items": 24,
-   "rounds": 21
+   "items": 30,
+   "rounds": 26
   }
  ],
  "rounds": [
+  {
+   "id": "tacitlabs|48",
+   "company": "Tacit Labs",
+   "stage": "Series A",
+   "amount_musd": 48.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Health & Wellness"
+   ],
+   "date": "2026-12-11T03:05:00+00:00",
+   "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5",
+   "source": "BigGo Finance",
+   "feed": "Google News: AI Series A"
+  },
+  {
+   "id": "rematiq|23",
+   "company": "REMATIQ",
+   "stage": "Series A",
+   "amount_musd": 23.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Security"
+   ],
+   "date": "2026-12-10T21:47:03+00:00",
+   "title": "REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFp2d294MU9kVkNaNTQ5a0hvcU1KR1NST1o3cUhudktJSk1zdzNMejAzX190c3hqWFJITm44aEFJZm1jZk1UWThJaV9pek9pM3NmVmNuRXRrcDdKTDc3WnJpalBVNXpvYXNEU1dhaXFNYUktdUxJWlJONW5TTktvOEZKUVlESG13WEZOQXhNM1RFTTY2VUE?oc=5",
+   "source": "Unite.AI",
+   "feed": "Google News: AI Series A"
+  },
+  {
+   "id": "conduct|100",
+   "company": "Conduct",
+   "stage": "Series B",
+   "amount_musd": 100.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Dev Tools & Infra"
+   ],
+   "date": "2026-12-10T21:27:17+00:00",
+   "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+   "link": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+   "source": "SiliconANGLE AI",
+   "feed": "SiliconANGLE AI",
+   "also_reported_by": [
+    "Unite.AI"
+   ]
+  },
+  {
+   "id": "rogo|400",
+   "company": "Rogo",
+   "stage": "Series E",
+   "amount_musd": 400.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Horizontal AI"
+   ],
+   "date": "2026-12-10T17:51:04+00:00",
+   "title": "Rogo Raises $400M Series E at $3.75B Valuation to Expand Financial AI",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalFWOUxNTnR2bTdaN3RQM0hGcGx0dUVEcEJFNlZBZ1J5X0RvdWE5WXpGOUtTT3c3STRpdEtxUTVWdjhVdk02TFIxVDZuVzh3cTU2T1dJWW1tX2FaUEhsT1VJVUluRFlmRDE2WTZoU1RWdHhSbm9IMjZyLWhlbi1qeHp6eTFTekV1eGNMRTdQLXdra1E?oc=5",
+   "source": "Unite.AI",
+   "feed": "Google News: AI Series B",
+   "also_reported_by": [
+    "Dealroom",
+    "The Business Journals"
+   ]
+  },
+  {
+   "id": "valkai|1500",
+   "company": "Valkai",
+   "stage": "Undisclosed",
+   "amount_musd": 1500.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Health & Wellness"
+   ],
+   "date": "2026-12-10T17:41:28+00:00",
+   "title": "AI drug-development firm Valkai raises funding, lifting its valuation to $1.5 billion",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBzRXF3dlFTSUs1R3B5S25HNk5ab0ozZGtUYlZ0MllZOXZFZUJZRTl1R0JFRkZsRFRWcmRJNVh6dw?oc=5",
+   "source": "jawlah.co",
+   "feed": "Google News: AI Series B"
+  },
+  {
+   "id": "minml|9",
+   "company": "MINML",
+   "stage": "Seed",
+   "amount_musd": 8.89,
+   "amount_approx": true,
+   "currency": "£",
+   "investors": null,
+   "sectors": [
+    "Horizontal AI"
+   ],
+   "date": "2026-12-10T17:31:55+00:00",
+   "title": "Cambridge grads' AI startup MINML lands £7m seed round",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3psNFhHS2g3VzlWa1I4TVFJczR1cGJmb3E1WWVFcEUzUmJfX1prS3p3c3NWX3lxMlZWdzlTeWVUOGgwVl9oaFNmMGNSUGpOOWFaU3NwSzJHUnR3X3dnQlNDZlVXeWE4djhnUUdBNXFrSjlPd2xNX0dDM3hJRWVpMDlfa2paMVBEWnQwNjJQVQ?oc=5",
+   "source": "BusinessCloud",
+   "feed": "Google News: AI seed round"
+  },
+  {
+   "id": "zainar|190",
+   "company": "ZaiNar",
+   "stage": "Series A",
+   "amount_musd": 190.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Horizontal AI"
+   ],
+   "date": "2026-12-10T16:52:03+00:00",
+   "title": "ZaiNar Raises $190M Series A2 at $3.5B to Scale Carrier Deployments",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPam9vdHBfdE1MRTR5VFRSTWwzMFVNZ3ZoQk43a2R3Zm5ZejhubHNQdGJBZGFPSk82eVNwTHhXQWp0ZlRHWTNJTWp0SGRtTXJjTDBHVE0td3J1UkVuRFdFdVl1Q1hQTk42N2tzdFA3RTBzb3RrT3FsMzBuZDBQMEJxYU4yRlBlaWRTaERBNHI1WHI?oc=5",
+   "source": "Unite.AI",
+   "feed": "Google News: AI Series B"
+  },
+  {
+   "id": "runlayer|90",
+   "company": "Runlayer",
+   "stage": "Series B",
+   "amount_musd": 90.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Horizontal AI"
+   ],
+   "date": "2026-12-10T16:22:03+00:00",
+   "title": "Runlayer Raises $90M Series B to Scale Enterprise AI Agent Governance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblF4S1pFVDZOZ0FxN0lWRXNuUU5wLTVUOVhEaUZZNGxZSmlXc3had2VSVmpieERLdTNTb0w1aEU0cHB1XzYwMnRDVFZmM2lJMkJUNHVtcXZzNy1Hc0FhalZtYVpkZDRsbktpV255QlhDYjNtcEw5ZlBEM2NUaEp3TTZMMFBQWkNZSVRRMU9UY04wb01N?oc=5",
+   "source": "Unite.AI",
+   "feed": "Google News: AI Series B"
+  },
+  {
+   "id": "oolka|45",
+   "company": "Oolka",
+   "stage": "Series B",
+   "amount_musd": 45.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Horizontal AI"
+   ],
+   "date": "2026-12-10T11:55:03+00:00",
+   "title": "Oolka Secures $45M Series B As Dhruva Tops 20M Reported Users",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZk1qUkIwN0t5WHlwNDYzdzFBNi1BOVpILVVZMHBLTjVMYlYwdDVjVUNzOTRXVjJvRlpVOWFjQ0RqUEV3NjF2Rmc4enFjTU1MaTVMU21mRW1rWGI4QmVWdHA3NVA5a25MdmFvX3lTYTJwNTNVOTdaRUpBb2NNYk5SZy1WQ1cwbU1xdFE?oc=5",
+   "source": "Unite.AI",
+   "feed": "Google News: AI Series B",
+   "also_reported_by": [
+    "Passionate In Marketing"
+   ]
+  },
+  {
+   "id": "lucidean|44",
+   "company": "Lucidean",
+   "stage": "Series A",
+   "amount_musd": 44.0,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": null,
+   "sectors": [
+    "Dev Tools & Infra"
+   ],
+   "date": "2026-12-10T11:46:04+00:00",
+   "title": "Lucidean Raises $44M Series A to Commercialize AI Data Center Optics",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2dDUTB0c1IwaEhhcU9JczN0dV9acFJsc0FLY09lZGluYXo3eHl5b0ZMdk1Gd1BJYldZMWFvWDZpMHA0U1lHYWpYMFRCYVJFVF9vQkNGaWJ6S0pWUDhWNWpCeDhqakdrMTF6NEFZRG1sV0taQUtGdmk5MnlrTlNUQ01aODBiQXU0Zk5KMDlJc2tOVUE?oc=5",
+   "source": "Unite.AI",
+   "feed": "Google News: AI Series A"
+  },
+  {
+   "id": "beebop|20",
+   "company": "Beebop",
+   "stage": "Undisclosed",
+   "amount_musd": 19.87,
+   "amount_approx": true,
+   "currency": "€",
+   "investors": null,
+   "sectors": [
+    "Energy & AI infrastructure"
+   ],
+   "date": "2026-12-10T11:26:14+00:00",
+   "title": "Antwerp-based Beebop raises €18.4 million to ease power grid constraints and meet AI-driven energy demand",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRk5wU1JUSUZZbkdzMjFza05wd1V5S2h2Q0plUUJreHlxYzNiYVpVVmFxWU85amp3ZFZZd1BtX25BbktLRVZEb1lQeHUtMVp4N3BkX254UTIza0pWeG91b29hTnBqRVVLNlgzLXNBdGlSSGJUVW9ZQ2NKWkVEUThMN1FlS1NxRjhLdTU3Mll0dlVVZGxJQnN1SWxqTDV4UW5hN2Z1WTZIWlpMUkhtZVZod2lHd2hmSUg4M2xBa0Rub0h2WGNUUDlyd2VQMldOYWdkd3VxUWUxUThNQQ?oc=5",
+   "source": "EU-Startups",
+   "feed": "Google News: AI Series A"
+  },
   {
    "id": "hercules|41",
    "company": "Hercules",
@@ -82,13 +279,15 @@
    "source": "SiliconANGLE AI",
    "feed": "SiliconANGLE AI",
    "also_reported_by": [
-    "Unite.AI"
+    "Unite.AI",
+    "AiThority",
+    "MLQ.ai"
    ]
   },
   {
    "id": "amca|960",
    "company": "Amca",
-   "stage": "Undisclosed",
+   "stage": "Series C",
    "amount_musd": 960.0,
    "amount_approx": false,
    "currency": "$",
@@ -101,7 +300,10 @@
    "title": "Amca raises $960M to modernize aerospace and defense part manufacturing with AI",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkpUVUdaNy1yUHR4RTR6elJIbElwRDRQRlZnQ1FoSG93amRHcXVyT1ZtTlNnMU9DcDJSU05rVzFINkFOYTBmc0FFbFVMRjFfbW05eFctcUpTdmFqT1Z6TlJnUS1rdVVuZHE3ZW5JQ3o1MkZFM3BDZk1LdU9iYmd5M01oem5ZM3Nsc210TkVTMDVKNVdabnBYa00xQUg0SGJxZkhWc1V5OE80Vm8?oc=5",
    "source": "The Business Journals",
-   "feed": "Google News: AI Series C+"
+   "feed": "Google News: AI Series C+",
+   "also_reported_by": [
+    "Unite.AI"
+   ]
   },
   {
    "id": "exa|500",
@@ -124,7 +326,8 @@
     "Yahoo Finance",
     "AI Weekly",
     "Unite.AI",
-    "MLQ.ai"
+    "MLQ.ai",
+    "Ventureburn"
    ]
   },
   {
@@ -142,7 +345,8 @@
    "title": "Astrocade Raises $60M Series B-1 to Expand AI Creation Platform",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQm9RMjByVlB1c1RRWUVWVV9seXNORlNRMVdBWkVkY1VaT3Q0SlBNTUM0U2tQM2RiVTB3TWhYNWkwY3BPckJCbVFxVHZLQlVWMWJpMEd4VTIwLVVQdk5nQ1Q4WGNXbnJZVmI2RkVmSEVrYkdlRXlZcFRCbkQ1ZEoxYjJXalFJb2dUVnhCSw?oc=5",
    "source": "Unite.AI",
-   "feed": "Google News: AI Series B"
+   "feed": "Google News: AI Series B",
+   "also_reported_by": []
   },
   {
    "id": "perimetercompute|41",
@@ -159,7 +363,8 @@
    "title": "Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0VtdFBEblY1Yldzck5fUWs4Zk9tRkhjaENBc2MyTmtlUzdXMTRnTG41ZDEzRjRUTVRrcDlza0FuSWdQNFZaYnhhbGRFcHl6NFZJUnFCWm1lZmY1Y3RjQ3VLWHZWUnpfQ3g1UU4tNjlJeVJubWRtWG5Yc194NGw4cjhvX2MtX3BxZWY0?oc=5",
    "source": "Unite.AI",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": []
   },
   {
    "id": "litellm|25",
@@ -176,7 +381,8 @@
    "title": "LiteLLM raises $24.7M to help companies control AI access and spending",
    "link": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
    "source": "SiliconANGLE AI",
-   "feed": "SiliconANGLE AI"
+   "feed": "SiliconANGLE AI",
+   "also_reported_by": []
   },
   {
    "id": "amazon|41",
@@ -210,7 +416,8 @@
    "title": "Minds Raises US$5M Seed at US$88.88M Valuation Cap to Scale AI Agents",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0RnYmZzaVE0enRZOHgzV1JqdHhoSmtPUzJUa2lRN2xZYlNDZHVoTHBqT1hQYWRlTnE3Ymo3VFpIYVFUeXJjdXlnSWN3U2hKS1ZmYXhPWWhLOVdabGNHc2xGNjgxNVh3YUpGbEdTaGJ3cHJnYXV2MlhGM09mUk1BeTdnUjNjZTVmRnZaWm5waFJ3dUtHQmc?oc=5",
    "source": "Unite.AI",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": []
   },
   {
    "id": "xagesecurity|65",
@@ -227,7 +434,8 @@
    "title": "Xage Security raises $65M Series C for AI-era identity security",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNG5GWEo1ZlBCWW9LSURhQU53clZHTWU5bEs0TDcybFFjODRKaE85dmdnWlN3Wi1oNzNtelFXWDNvNW9aT0JjZE1ocHA0NXNtZExNRWpDSzgwM2JabWVKczFyTTVlUEpvSkNwLWkxUDE1dzZvVVdBU0pBUHZReUowNHdKcy1tNzY3NHlTN21yMENScWlRYUYzazVXcmg?oc=5",
    "source": "Dealroom",
-   "feed": "Google News: AI Series C+"
+   "feed": "Google News: AI Series C+",
+   "also_reported_by": []
   },
   {
    "id": "agentphone|4",
@@ -247,7 +455,8 @@
    "feed": "TechCrunch AI",
    "also_reported_by": [
     "SiliconANGLE AI",
-    "Unite.AI"
+    "Unite.AI",
+    "TechCrunch"
    ]
   },
   {
@@ -265,7 +474,8 @@
    "title": "Tapstitch Raises $42M Series A to Invest in AI and Global Infrastructure",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOU40ODlpSERxYjQwaTdXYVp6MkxFclVvd0pHRVpGTmQ4YlVGWjdRM3VJdWlQajJPdm96ck5mNXJYcDZmZ01JTFVXbG5IVUlGYWtuOXlnLTRIbHp5Rml1bFFEaTg3aFVpd1hBbUlfZkNqZ0RGRFVMN2toa1JzenNsU19tWDBBU21fNWdfYldpMWhUN3JFejQxTA?oc=5",
    "source": "Unite.AI",
-   "feed": "Google News: AI Series A"
+   "feed": "Google News: AI Series A",
+   "also_reported_by": []
   },
   {
    "id": "curium|9",
@@ -282,7 +492,11 @@
    "title": "Curium Raises $9 Million to Help Brands Show Up in AI Search",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQaFV5VWxqU2kySGpJWDBYOENOdU5wTVpkSUUxSVFCZGs2NWt2bzFoWFhid25XOFRIYmozQnc1UG9WTEdvUlF1TGdQc0IwU1I1TzlMejV4dTcwZFVMNXRLMXhYVDZHX29qR29nSnBsMnM0dFot?oc=5",
    "source": "Unite.AI",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": [
+    "Digg",
+    "Indian Startup News"
+   ]
   },
   {
    "id": "latentworlds|30",
@@ -299,7 +513,8 @@
    "title": "Dutch startup LatentWorlds raises €28 million for the global deployment of physical AI",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVhkeEpaMzgtRkg0Y3ZfbF9RT3VJOTVKTFJBZU1DYlZxWDdTODY4dkJySkZVQlRPeU1nakNsajJrOHBRdGNidzVHYzdhMjh4NlVTQ0txUWFNX3ZIZXJCV0lrOElpdTY3c2hsTlM4bVJ0WEVxb29pdGRwa3l0NXFwcHhfcnJRR1BDdEdNUWVEajdyajZoX2J5ZTk3YnFETW5PbzdtVkxaU0NiYnM1OTFRVzB6bnVoQ0luSXZvVUpxZ2M?oc=5",
    "source": "EU-Startups",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": []
   },
   {
    "id": "calyx|10",
@@ -316,7 +531,8 @@
    "title": "Calyx Raises $10M Series B to Expand AI Poultry Supply Planning",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZU15X1RGMEtzeW1tUFh1ajkwNWF2aEgxTXBvV2EyU3FWQXZ2SmFOMkdxbXQ5YXd6RktKRlBhZkpRM0tMN3QteGxlbFZoTzRlSVRlb2s5aDJlR2E5bmZzdW40UUNBZ2dHcXdvcm1tbjk1eTNadm1DM0dzLTdoTXJnd0hPNDR6T2Zna2I1eQ?oc=5",
    "source": "Unite.AI",
-   "feed": "Google News: AI Series B"
+   "feed": "Google News: AI Series B",
+   "also_reported_by": []
   },
   {
    "id": "burgerindex|4",
@@ -333,7 +549,8 @@
    "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS01aR0gtZVR2b0JZNXBBbFRKOF9WNkJyeHRQZWMxTlpzdTRrYTg1TTNNdkdoaFc5Y0o4NFJVYzhrZm1BQU13ZWVnRjlZaXQzYmxTbzY4OTVTUG8xN1E2MjBYNVY1NFFfNDVCcENkRFpzRnJoUlpMT3Fyb0ZFUVpnWHExSzNuRlNKMk1UOVZLaEh4YlVzR2hNUS1NWVZmeE0?oc=5",
    "source": "Tech.eu",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": []
   },
   {
    "id": "mecka|126",
@@ -352,7 +569,8 @@
    "source": "AI Insider",
    "feed": "Google News: AI Series B",
    "also_reported_by": [
-    "BetaKit"
+    "BetaKit",
+    "MLQ.ai"
    ]
   },
   {
@@ -392,7 +610,10 @@
    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "source": "TechCrunch AI",
    "feed": "TechCrunch AI",
-   "also_reported_by": []
+   "also_reported_by": [
+    "TechCrunch",
+    "MLQ.ai"
+   ]
   },
   {
    "id": "zo|20",
@@ -431,7 +652,8 @@
    "title": "Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWlDOTBpNkZSeU5QbkhPbUdmb1NhblZ1dUNpZ0ZnS0JDdzJGVDkzVUdhbThYYmRCeTRndTExSFdwVXdsMUpFZ0c5SW9Templel94OG5kMm04RERSZkdRczJXTlptOVpiUUZtcl9xUGdUWERXVDNpYUFsdjVWdnl4MjVtOXJWdkdRM3hNNlVGU0RNWk5HRGJlZzlwTE5LMmxkNTVjdDAzbm1PQjVuYlhyejQ5TTV2RXNyNEh5ei1zSGpMQnNHejd2Q2pYZFNzUQ?oc=5",
    "source": "GeekWire",
-   "feed": "Google News: AI Series B"
+   "feed": "Google News: AI Series B",
+   "also_reported_by": []
   },
   {
    "id": "formal|35",
@@ -594,7 +816,8 @@
    "also_reported_by": [
     "The National Law Review",
     "Unite.AI",
-    "Nursery Management"
+    "Nursery Management",
+    "The Manila Times"
    ]
   },
   {
@@ -629,7 +852,8 @@
    "title": "Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as Investors Concentrate on the Next Wave of Security and AI",
    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSVB4UGxRM0UzeHZfazY0eElQNEYwRDBaeXl3MWlZZUpqTkVZdzZIUU5mem56Y0VtR20yR0RvTzEzVVdfRVR3M1dpdVlfalNsSU51eW51TzlaX1ZiTE5NUFJ1aUJjZk1yUDlwU0dpczMzWEVZMjE1V2h5VjZIMUZ3SHRreTFwN0ZVS0hrZTJSTHp5VlJPWlpYam5nN3MzTkp1aHBYdjAtNFVOWVRWRy12RkVrMmhRbFd0c3gwRjhiNURybW9Qb01QN3FGUG5EZ1NlT2hCeWZaV2FaNzViMjVQUjV2QTlWU2lwTHhHN09qM3BVaGxQX1ItMVJQUG1HdGd1ZVMtaDVfdXpxcnN0a0NaaGJXMS1rbEMtemfSAZ8CQVVfeXFMTWVsVkVKME1nTFFCYXBFNXd5dFkyVENZVVN3VEdjOXZud2JHUjRoTE56M3ZLNFNvOGdsbEFkM09FeXpydTFCUi01VU5mWlZqdGF3OEhxWm9TN1NLamIwUzJmVTN2c1AwekE3SkpEYVh3OWdvWVFRd1JiT0ZBa0FvUjAyZUMycFJrWi1mOHlmbGhhUjZiejE4MmhWbFZycHRvUThkbTVOM3pJdjN4eTRTb0VJTk1mdnJLUzRlbTR4X2VNdnBfM2U2dm5vazZWd29mUm43WmtWeU9aTF9WVTdJemEzeElaWUswMHZZWGNmMzhCUl95WXhoaEVQZHdPb0VCMUhwcG1LalBtNFpDTVRERnl3eEswYXNsdFY3dkI4djQ?oc=5",
    "source": "The Manila Times",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": []
   },
   {
    "id": "innox|5",
@@ -1025,7 +1249,8 @@
    "source": "Unite.AI",
    "feed": "Google News: AI Series A",
    "also_reported_by": [
-    "Dealroom"
+    "Dealroom",
+    "Ventureburn"
    ]
   },
   {
@@ -1081,7 +1306,8 @@
    "title": "AI-Native Health Insurer Antidote Health Raises $200M Series B at $1.2B Valuation",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HMW5qRmJnY05JZ1V2dVFnX2JGcDJpVWhTMG9BUWVFOV9uWldiMnk1anV1T0M1bGFNaFp6R05FRkhpMGhEZ0Q3LWh3WElhWkt4Q1Vv?oc=5",
    "source": "Wowtale",
-   "feed": "Google News: AI Series A"
+   "feed": "Google News: AI Series A",
+   "also_reported_by": []
   },
   {
    "id": "count|6",
@@ -1279,7 +1505,8 @@
    "title": "Talp raises pre-seed round at $40M valuation for AI customer simulation",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjc4Q3JSb0c2cm5aSXFIOXoycW16bnFCMVlxRzVWOGpLcnBkaUl2YnlxTFpva3dVZ0J1VVgxMEFDQTYxTXVhZE1KUWhDUnZ2eTFOVndpeWVLUEsyUzFwMjlmSWVpeGZEWEJOUm00bVlReXhhMmtsT08zeWRYWnpSSktLY0NxR09VMi1jNHdITEhFS0VYVjN1X2tGRkRxOG9Z?oc=5",
    "source": "Dealroom",
-   "feed": "Google News: AI seed round"
+   "feed": "Google News: AI seed round",
+   "also_reported_by": []
   },
   {
    "id": "pangram|50",
@@ -1302,7 +1529,8 @@
     "Wowtale",
     "Unite.AI",
     "MLQ.ai",
-    "The Next Web"
+    "The Next Web",
+    "Digg"
    ]
   },
   {
@@ -1803,7 +2031,8 @@
     "OfficeChai",
     "The Tribune",
     "TheWire.in",
-    "ThePrint"
+    "ThePrint",
+    "The Week"
    ]
   },
   {
@@ -7385,179 +7614,483 @@
    "source": "BW Disrupt",
    "feed": "Google News: AI seed round",
    "also_reported_by": []
-  },
-  {
-   "id": "alta|20",
-   "company": "Alta",
-   "stage": "Series A",
-   "amount_musd": 20.0,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Consumer"
-   ],
-   "date": "2026-10-26T22:45:27+00:00",
-   "title": "Alta Raises $20 Million Series A to Expand Consumer and Enterprise AI Fashion Services",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUQ1SHNwTDVSYlNoNUJ2SmFjU0psRXl5LWJmVTRKNzNzRGN6RTByNktGYWZIRE81T25sWEtzeFFEeVB2UmswTVo2cTAwR2RuZWdod2l6OHZNeU80N0RRN0N1OFY5RVhYQzU1WHBRcUVQTm5EYmlTMDZMRkR2YW5FMg?oc=5",
-   "source": "Oui Speak Fashion (OSF)",
-   "feed": "Google News: AI Series A",
-   "also_reported_by": []
-  },
-  {
-   "id": "deload|0",
-   "company": "Deload",
-   "stage": "Seed",
-   "amount_musd": null,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Horizontal AI"
-   ],
-   "date": "2026-10-26T16:36:51+00:00",
-   "title": "UVU-linked startup Deload raises seed round for AI personal-training platform",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2p3a005Z2txV3ptcDZBQlZ1czB3TnRVNXhPQVJJaVBGaFRyZlRqTE1Pdm9nTjkzTFBtQV9NOG1YR2NscDF5eTJKZEh1VHU3UlVNXzZMSGZ4MFVFVGlnaHVYSmVBYzBVRkgzRGtoTThuUmdIaGRXUW1kdzJOOHNfdTdialBxS3IyMHZWZnpnWU9WOUp3MXNfMEg5cGVhdzNMb0swelNZZ1l2MEZFRFk2NA?oc=5",
-   "source": "Dealroom",
-   "feed": "Google News: AI seed round",
-   "also_reported_by": []
-  },
-  {
-   "id": "bedrockrobotics|600",
-   "company": "Bedrock Robotics",
-   "stage": "Series C",
-   "amount_musd": 600.0,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Robotics & Industrial"
-   ],
-   "date": "2026-10-26T16:05:42+00:00",
-   "title": "Bedrock Robotics Raises $600M Series C at $4.1B Valuation to Expand Autonomous Construction Equipment",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa0FDcVdUdzNiRDhOMVBFV3QzZm1weHFiNXJ0ZFQ5eVcyZWV0ZWdTT0NJV3d4bS10YnVvYWE1X2ttMmlNdER3MDUxWDY1cER4QTRRWkNJNGZ2T01BTDNJa0prbXNPNUU0Q3VfM2VFcHQya0hHQjJHWkoyekhieTFValdZc1FIdUVLRElRQ2lQUDVQOTVFZUdkOHRCRnhlejkzTmt6NzFZaGJOQklkM21HdWx2QnRPeHNPVFM3TV9HNDhuQ0tCLXJ3Q1IyNWJueUdOY21R?oc=5",
-   "source": "AI Insider",
-   "feed": "Google News: AI Series C+",
-   "also_reported_by": []
-  },
-  {
-   "id": "nevis|70",
-   "company": "Nevis",
-   "stage": "Series B",
-   "amount_musd": 70.0,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Horizontal AI"
-   ],
-   "date": "2026-10-26T16:05:11+00:00",
-   "title": "Nevis Lands $70M Series B to Build Out AI Agents for Financial Advisors",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWh3OG1EaFJ1Y2laQjA5UHVrSGpZeklYR3ppNEFFRFRZeVZQNG1XSk12ZnZOS2JGSUJSR053dkJURms4U3JSalRENWpEdU9FVllvTFFHVDJwNmFYckEwYzRJNTBJaktTcldneHFEVWh6dHhSNkVLZUhTZVBOUWpxbW5MM1R1a3d5Q0dvTTRpNGItVHBDQWpV?oc=5",
-   "source": "Unite.AI",
-   "feed": "Google News: AI Series B",
-   "also_reported_by": [
-    "EU-Startups",
-    "AI Insider",
-    "Yahoo Finance"
-   ]
-  },
-  {
-   "id": "colare|2",
-   "company": "Colare",
-   "stage": "Undisclosed",
-   "amount_musd": 2.5,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Horizontal AI"
-   ],
-   "date": "2026-10-26T14:48:22+00:00",
-   "title": "Colare raises $2.5M to test hardware engineers",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaFdvSUNkUDZHWHFQYWNFSkVXYUw5QlV3RWVrSzNiN1lQamNZYmh4dUg1dmh4dUphYkZlSFA1d0xub1Q1ZjdiY1FjTUR5em9jVDhLVWI2Ny12UGZjWDJreTV4aFoxblZlWHJvcy1XZFVyaXF1YVN6Qy1oMXdLSmo0LWpHR1czRnpwMzY4UnllaFVuT0Jjb2ZsekFEUkdrc0k?oc=5",
-   "source": "StartupHub.ai",
-   "feed": "Google News: AI seed round",
-   "also_reported_by": []
-  },
-  {
-   "id": "omabit|2",
-   "company": "Omabit",
-   "stage": "Seed",
-   "amount_musd": 2.0,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Horizontal AI"
-   ],
-   "date": "2026-10-26T13:43:00+00:00",
-   "title": "Genomics Data Analysis AI Startup Omabit Raises $2M in Seed Financing",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVBJR2tNQnBfR3BhTGRITkhmclhUYnRNcTdZMV92U3RXMV91T3p6bVdSZVpVVGIyX1JTa3Vfb1BZQUFOWUEyVEl5d2RTWElvbkcxcDhhSWttNExXdXAtRVFiWkVUVEN0SUQxMk5zSlJzQWVBdmduNVF4ay10dWZqRkFVa1lWeEZxVUt0RWVlNGRqZVpLNlEwRXNaVQ?oc=5",
-   "source": "GenomeWeb",
-   "feed": "Google News: AI seed round",
-   "also_reported_by": []
-  },
-  {
-   "id": "overwatch|15",
-   "company": "Overwatch",
-   "stage": "Series A",
-   "amount_musd": 15.0,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Security"
-   ],
-   "date": "2026-10-26T12:58:49+00:00",
-   "title": "Overwatch raises $15M Series A to fight AI-powered cybercrime",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTJjZ3VxZ3daWmYtd2p2Mkg0eGY3NmRqRVhrMTRCMklFZllnUVlzLS1YVkNQT2YycmlUbmlkODJXVTZIS25kZHVuUWYyY0p2RXlpTmZ6OXpraDB4TlhnYWNtVmh0YUZWNjBCanlLQjhwVzZuNHh5TDA2MWFFU3RqUGMtdjdqODR4cjRKSF9qYUdWQlVnSldvNjJR?oc=5",
-   "source": "Dealroom",
-   "feed": "Google News: AI Series A",
-   "also_reported_by": []
-  },
-  {
-   "id": "tokyoartisanintelligence|8",
-   "company": "Tokyo Artisan Intelligence",
-   "stage": "Series C",
-   "amount_musd": 8.1,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": null,
-   "sectors": [
-    "Dev Tools & Infra"
-   ],
-   "date": "2026-10-26T04:52:33+00:00",
-   "title": "Tokyo Artisan Intelligence raises $8.1M Series C first close for AI chips",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDk5MkpUVlMyRlBXNXdhRGhsc19VRzQzRUdPX2VOaXdySTZGamFhR3NJTUpkeWJmR0Y1TjdWX1c2ODFqTFJvdDZXSWtENjlMQlFwS3RUU1F4V3NIMXYzS2JPSHRyZ1VyMDNBMnVPbG95eHI5RzFHVE85eDk4WWxBVEg4VHBHbThGTWFhaDUxcVRDcnQyWE1kYzRTSTdKZk5kNk9JaGt4OGJGdw?oc=5",
-   "source": "Dealroom",
-   "feed": "Google News: AI Series C+",
-   "also_reported_by": []
-  },
-  {
-   "id": "ailytics|7",
-   "company": "Ailytics",
-   "stage": "Series A",
-   "amount_musd": 7.4,
-   "amount_approx": false,
-   "currency": "$",
-   "investors": "Tin Men Capital",
-   "sectors": [
-    "Robotics & Industrial"
-   ],
-   "date": "2026-10-26T03:36:36+00:00",
-   "title": "SG-based industrial AI startup Ailytics raises $7.4m led by Tin Men Capital",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFFTU2tvTDBzSXI0WEpsZmtDQjBLQ0kyaVYwOGUtTmZINzM2ZGVZVGJNdFJydUd3QUVyckVPVWRlV2VDWEQxTnNfbF84alJxOHFfczcxWUdIU2J1bEJhNmY1VXVIRFFsMFd6d3hCMGtvZndfbkV6aW9YU1pSd3BjN2NKZ2FYZw?oc=5",
-   "source": "DealStreetAsia",
-   "feed": "Google News: AI Series A",
-   "also_reported_by": [
-    "Dealroom",
-    "TNGlobal",
-    "BackScoop"
-   ]
   }
  ],
  "news": [
+  {
+   "id": "a83593631fc7",
+   "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5",
+   "date": "2026-12-11T03:05:00+00:00",
+   "source": "BigGo Finance",
+   "is_round": true,
+   "sectors": [
+    "Health & Wellness"
+   ]
+  },
+  {
+   "id": "5c4a09aa79ce",
+   "title": "Google’s newest speech transcription models are faster and make less mistakes",
+   "link": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+   "date": "2026-12-11T02:16:11+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "737ef8068248",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "date": "2026-12-11T00:55:42+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "c71646b469c8",
+   "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
+   "link": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+   "date": "2026-12-10T22:50:41+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "f31e80f8b799",
+   "title": "Astrocade bets on AI game creation to challenge tech giants",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTZKNl9VRjd0RGp4QzBRMzZVV1N0bF8zSlVnM3k5Y1R5SzJ1c2ZJa0dqVGFFNElpdWtNa3RUWkNVZlpwdXVEa25MS0NObUMzTTNGRm1kQVg5SGRtUUhMVGVYWWFOMDU0VmFRQTI0bWpVZ1k4MjhvU2tzbE1RQ0FrZmIzSWRkUjdTSkVtXzUySGFMM0ZfdExDZUpIZ21rNW03N2plZW5odHI4WU9jMmZWNw?oc=5",
+   "date": "2026-12-10T22:18:06+00:00",
+   "source": "The American Bazaar",
+   "is_round": false,
+   "sectors": [
+    "Consumer"
+   ]
+  },
+  {
+   "id": "1c150286b911",
+   "title": "REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFp2d294MU9kVkNaNTQ5a0hvcU1KR1NST1o3cUhudktJSk1zdzNMejAzX190c3hqWFJITm44aEFJZm1jZk1UWThJaV9pek9pM3NmVmNuRXRrcDdKTDc3WnJpalBVNXpvYXNEU1dhaXFNYUktdUxJWlJONW5TTktvOEZKUVlESG13WEZOQXhNM1RFTTY2VUE?oc=5",
+   "date": "2026-12-10T21:47:03+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Security"
+   ]
+  },
+  {
+   "id": "41d9f1fb0c3b",
+   "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+   "link": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+   "date": "2026-12-10T21:27:17+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": true,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "06ee2d49e5e9",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "date": "2026-12-10T21:20:03+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "b84ba50234e5",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "date": "2026-12-10T21:14:59+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "45835c55aaca",
+   "title": "Rogo lands $400M Series E at $3.75B valuation for its AI software aimed at financial institutions",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLW9DNFVadmVVT1F4UUFGVXZ6V296LTV6Z0w0VVU1V1Zudy1tVWJxQ0F5aVZWb1E4bGo0LTNYZ09yQk83M3JreVpjZW11OG9DVUhWalVpREJ3ekdaNndRRzJzcnVXZFlBZHBWZUQwNDdTZV9DeUJNaTZsTmJuWExfTzRzZ3Y4ak44?oc=5",
+   "date": "2026-12-10T19:59:00+00:00",
+   "source": "The Business Journals",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "4498b571c5a7",
+   "title": "Curium raises $9M to get brands into AI answers, Inc42 reports",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Vk5FRUFHdFBMb3pUcmZScGpQZkZueDBKOU9XS3ZDQy1PX05Za3Qxc1JYVjI3V3B3LWRqNmlQbmFYZGd2?oc=5",
+   "date": "2026-12-10T19:08:32+00:00",
+   "source": "Digg",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "de5b746d4eb6",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "date": "2026-12-10T18:49:39+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "aacd3159eb0a",
+   "title": "Rogo Raises $400M Series E at $3.75B Valuation to Expand Financial AI",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalFWOUxNTnR2bTdaN3RQM0hGcGx0dUVEcEJFNlZBZ1J5X0RvdWE5WXpGOUtTT3c3STRpdEtxUTVWdjhVdk02TFIxVDZuVzh3cTU2T1dJWW1tX2FaUEhsT1VJVUluRFlmRDE2WTZoU1RWdHhSbm9IMjZyLWhlbi1qeHp6eTFTekV1eGNMRTdQLXdra1E?oc=5",
+   "date": "2026-12-10T17:51:04+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "ecab542cb955",
+   "title": "AI drug-development firm Valkai raises funding, lifting its valuation to $1.5 billion",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBzRXF3dlFTSUs1R3B5S25HNk5ab0ozZGtUYlZ0MllZOXZFZUJZRTl1R0JFRkZsRFRWcmRJNVh6dw?oc=5",
+   "date": "2026-12-10T17:41:28+00:00",
+   "source": "jawlah.co",
+   "is_round": true,
+   "sectors": [
+    "Health & Wellness"
+   ]
+  },
+  {
+   "id": "60a36b0b9f15",
+   "title": "AI needs an architecture that keeps its options open",
+   "link": "https://venturebeat.com/infrastructure/ai-needs-an-architecture-that-keeps-its-options-open",
+   "date": "2026-12-10T17:34:48+00:00",
+   "source": "VentureBeat",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "079fe4bc3d6f",
+   "title": "Cambridge grads' AI startup MINML lands £7m seed round",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3psNFhHS2g3VzlWa1I4TVFJczR1cGJmb3E1WWVFcEUzUmJfX1prS3p3c3NWX3lxMlZWdzlTeWVUOGgwVl9oaFNmMGNSUGpOOWFaU3NwSzJHUnR3X3dnQlNDZlVXeWE4djhnUUdBNXFrSjlPd2xNX0dDM3hJRWVpMDlfa2paMVBEWnQwNjJQVQ?oc=5",
+   "date": "2026-12-10T17:31:55+00:00",
+   "source": "BusinessCloud",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "747c75d96c7f",
+   "title": "ZaiNar Raises $190M Series A2 at $3.5B to Scale Carrier Deployments",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPam9vdHBfdE1MRTR5VFRSTWwzMFVNZ3ZoQk43a2R3Zm5ZejhubHNQdGJBZGFPSk82eVNwTHhXQWp0ZlRHWTNJTWp0SGRtTXJjTDBHVE0td3J1UkVuRFdFdVl1Q1hQTk42N2tzdFA3RTBzb3RrT3FsMzBuZDBQMEJxYU4yRlBlaWRTaERBNHI1WHI?oc=5",
+   "date": "2026-12-10T16:52:03+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "d6a9b1030f50",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "date": "2026-12-10T16:39:55+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "4717901679d0",
+   "title": "Runlayer Raises $90M Series B to Scale Enterprise AI Agent Governance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblF4S1pFVDZOZ0FxN0lWRXNuUU5wLTVUOVhEaUZZNGxZSmlXc3had2VSVmpieERLdTNTb0w1aEU0cHB1XzYwMnRDVFZmM2lJMkJUNHVtcXZzNy1Hc0FhalZtYVpkZDRsbktpV255QlhDYjNtcEw5ZlBEM2NUaEp3TTZMMFBQWkNZSVRRMU9UY04wb01N?oc=5",
+   "date": "2026-12-10T16:22:03+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "9fc60639c0e7",
+   "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+   "link": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+   "date": "2026-12-10T16:20:16+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Robotics & Industrial"
+   ]
+  },
+  {
+   "id": "e68410e6760f",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "date": "2026-12-10T16:00:00+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "57c1c6755dc1",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "date": "2026-12-10T15:20:13+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "7527b94cbb99",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "date": "2026-12-10T14:58:02+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "389a932d4469",
+   "title": "Rogo raises $400M Series E at $3.75B as AI revenue tops $100M",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2NTQ21RNlgwQWVCSmpQMGNtVURvWHgweVlKRXdlSWlMNzJsU3ljVmZjOGZ0RlZqb0pwbTJtc3JEbWI4OVdEcExhbkRDZFlHOUlWTVVDemFoeE5JeEg2ZXlrQ1VJNng0aTNiLWJqaHZPWUNaMFBqUlBDSXRYZmdNcjdwVzEtUi1CLXhRdHpBOXowM1A3eTZv?oc=5",
+   "date": "2026-12-10T14:50:27+00:00",
+   "source": "Dealroom",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "9a7aa10cff64",
+   "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWZFWnhiMG9UcEw3Zkc0SjgyZkFQWmdJRGhNbV9yNDByWkExUGpTWERyeG1ZcjBzQ0RDU29OWEdLUEladUFZbVRsazlERWQ3RGt3UlE0SWpOc2ZRcGZHZ19nc29QbDF4aGoxZ29tc3l0cVZnLWJvU2xqR3ljRDQ3b0Q1Rm4ybEVwSFEzZnI2RWNoTnQ5NWpnZF8ydHBHUld6bTRWaEVMUUN1cEhJZWc?oc=5",
+   "date": "2026-12-10T14:31:00+00:00",
+   "source": "The Information",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "086cef6ec47e",
+   "title": "Oolka's $45M Series B leads India's fintech-AI funding day",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckdJZGxWTHVHRFFGS3NkMHFTTkRFQmlCeHVyZFVzODFXR2ZVLW5IeGxSX000TjZpVWhvVnZ3NWJ3SzhmeGR5a21BLXJSeXlCWnRyZk5ncWFwUjRDSlI3eDBkVTJKbHRoSG94VThtWlNRTmNCVXZzMEYyazIwYVpzdnV2QjUyMEI4M1JsQjEwMXVYaXdPN1E?oc=5",
+   "date": "2026-12-10T14:30:22+00:00",
+   "source": "Dealroom",
+   "is_round": false,
+   "sectors": [
+    "Fintech"
+   ]
+  },
+  {
+   "id": "b1082f5b785f",
+   "title": "Who does ChatGPT recommend? AI startup Curium raises $9 million to help brands get picked",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVJUamc0UXRqZVZDYTJYWW5jMGU2WmZMbFVzbmRhNkxURmxxZVdndWY1YjRxSUNkUmlETWJqc2tteXRHNGRsSXN5VHpCZms3NlNheWk4YzFiUWtPSU16b3F6YnE0eE1XZTNiaS1zVEhWLWRNOEVWUW9ja0hacG92QXRYaVpaeTlEUjEzOWFqa3lVNFhrbGxNSmwxLU9uOWhmTFljY3BFQnFkSFBkcUNvRmtQdXlVWmpaSF9GdFdhUm1WOGdLSXRTNVg2aUJvN03SAc8BQVVfeXFMTTVSVGpnNFF0amVWQ2EyWFluYzBlNlpmTGxVc25kYTZMVEZscWVXZ3VmNWI0cUlDZFJpRE1ianNrbXl0RzRkbElzeVR6QmZrNzZTYXlpOGMxYlFrT0lNem9xemJxNHhNV2UzYmktc1RIVi1kTThFVlFvY2tIWnBvdkF0WGlaWnk5RFIxMzlhamt5VTRYa2xsTUpsMS1PbjloZkxZY2NwRUJxZEhQZHFDb0ZrUHV5VVpqWkhfRnRXYVJtVjhnS0l0UzVYNmlCbzdN?oc=5",
+   "date": "2026-12-10T14:24:03+00:00",
+   "source": "Indian Startup News",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "494bc9ec0554",
+   "title": "NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting",
+   "link": "https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting/",
+   "date": "2026-12-10T14:00:05+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "f07e30e999b7",
+   "title": "Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities",
+   "link": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
+   "date": "2026-12-10T14:00:03+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra",
+    "Security"
+   ]
+  },
+  {
+   "id": "f2afb4e9e9ee",
+   "title": "Startup News Today: Oolka, Curium, IPOs and AI Deals",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tU0R1XzlTZHJTZlZqN1ZKNlJEejFobGhweElYUnpQTDI4VHhQMnhwV01GMFdkaDdjWU1FVmstX0JGQlE2Z1FBZThlR0NkLTlRSUppcVUtMjRJcmtob3ljU040aklYUjdzZ1MzcnY2S09VdUdnN2xHVXFZd0kzaWfSAX9BVV95cUxPLVNEdV85U2RyU2ZWajdWSjZSRHoxaGxocHhJWFJ6UEwyOFR4UDJ4cFdNRjBXZGg3Y1lNRVZrLV9CRkJRNmdRQWU4ZUdDZC05UUlKaXFVLTI0SXJraG95Y1NONGpJWFI3c2dTM3J2NktPVXVHZzdsR1VxWXdJM2ln?oc=5",
+   "date": "2026-12-10T13:52:11+00:00",
+   "source": "TICE News",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "85104e5bf7c9",
+   "title": "Our Series E, $100M ARR, and the Next Chapter in AI for Finance",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aU0Z5VXR1N0l4Nzh5M1JxRG1sT2V6aFBpNHNhQWk4RGNhRzMtalpXMVRNY3N6X3J4VjBIamRaV3Z2ZXVhX01pR3RYX0V2bzNPRmNCUWZER2JHTHFLQVd2akZ2dlNpLU04S0NB?oc=5",
+   "date": "2026-12-10T13:50:00+00:00",
+   "source": "Rogo",
+   "is_round": false,
+   "sectors": [
+    "Fintech"
+   ]
+  },
+  {
+   "id": "9d9d6421e1a9",
+   "title": "Conduct Raises $100M Series B at $1.35B Valuation to Add Staff",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkxTUVlnS25RbU83dVI3RUwyQWVMLTZuRlJkTTYxVVZmRE4xcWFsSy1IRTAzSFNFWkp2Q3cxUWZGdnRTVDV2TlRJYjU4bndTcXYwRTJNYkFPTTgteV9LWHNCbnVoRGFWb2hVOW1UWTN4WFpWOVBmMmxVWXVPQm44Y3RVVGZBa01XM2c?oc=5",
+   "date": "2026-12-10T13:44:04+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "8d960c61743e",
+   "title": "AI startup HarmonEyes debuts new age verification tool that works by tracking eye movements",
+   "link": "https://siliconangle.com/2026/12/10/ai-startup-harmoneyes-debuts-new-age-verification-tool-that-works-by-tracking-eye-movements/",
+   "date": "2026-12-10T13:30:53+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Consumer"
+   ]
+  },
+  {
+   "id": "19351e9a05ca",
+   "title": "AI Startup Hercules Raises $41M Series A Led by General Catalyst",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1FVOEhqTVdrM0xxTDlOMThwZEVxX2RQRmdPVFdxMmxLSW0wQzF2TFV3ejZNNUJOUHlNZTZjVlN0bVg2SzFrcnBOaU9RUm1GQWpXN25SeWJ2ZmZ3eklnTmtiSXYyWXkzMlFBNDRwQ250MEFkY1RLQzlURlozbkQzN2VPdVZnSDU1NmJlNUZSSFlBcFZTUEpuX25aZVJ1Wl9hR0NGUm0yQlV5NjhmczlGRzJKV0s5MmM?oc=5",
+   "date": "2026-12-10T13:19:38+00:00",
+   "source": "AiThority",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "0254b05b8798",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "date": "2026-12-10T13:00:00+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "fbaec430271a",
+   "title": "Oolka Secures $45M Series B As Dhruva Tops 20M Reported Users",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZk1qUkIwN0t5WHlwNDYzdzFBNi1BOVpILVVZMHBLTjVMYlYwdDVjVUNzOTRXVjJvRlpVOWFjQ0RqUEV3NjF2Rmc4enFjTU1MaTVMU21mRW1rWGI4QmVWdHA3NVA5a25MdmFvX3lTYTJwNTNVOTdaRUpBb2NNYk5SZy1WQ1cwbU1xdFE?oc=5",
+   "date": "2026-12-10T11:55:03+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "dea7a3935b47",
+   "title": "Lucidean Raises $44M Series A to Commercialize AI Data Center Optics",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2dDUTB0c1IwaEhhcU9JczN0dV9acFJsc0FLY09lZGluYXo3eHl5b0ZMdk1Gd1BJYldZMWFvWDZpMHA0U1lHYWpYMFRCYVJFVF9vQkNGaWJ6S0pWUDhWNWpCeDhqakdrMTF6NEFZRG1sV0taQUtGdmk5MnlrTlNUQ01aODBiQXU0Zk5KMDlJc2tOVUE?oc=5",
+   "date": "2026-12-10T11:46:04+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "f3f30ded3d80",
+   "title": "Exa Raises $500 Million At A $7B Valuation To Power Web Search For AI Agents",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kRTNiZWxReTJLdHA1b2NTYm1TaHFoaDJ2dnVsZEVqVlZGZjVYajlWTmE1T01McVdrQkZtRV9nTXlIMTRZTFJNb0dYTm92Yk8wN0FGVm9TdFRmdk5BRDg3Q3FBQkxzWGJnVFpEOW9aMmgweWoxS0pvWmpMMnHSAXxBVV95cUxNZEUzYmVsUXkyS3RwNW9jU2JtU2hxaGgydnZ1bGRFalZWRmY1WGo5Vk5hNU9NTHFXa0JGbUVfZ015SDE0WUxSTW9HWE5vdmJPMDdBRlZvU3RUZnZOQUQ4N0NxQUJMc1hiZ1RaRDlvWjJoMHlqMUtKb1pqTDJx?oc=5",
+   "date": "2026-12-10T11:33:58+00:00",
+   "source": "Ventureburn",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "7c475a5d50cc",
+   "title": "Antwerp-based Beebop raises €18.4 million to ease power grid constraints and meet AI-driven energy demand",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRk5wU1JUSUZZbkdzMjFza05wd1V5S2h2Q0plUUJreHlxYzNiYVpVVmFxWU85amp3ZFZZd1BtX25BbktLRVZEb1lQeHUtMVp4N3BkX254UTIza0pWeG91b29hTnBqRVVLNlgzLXNBdGlSSGJUVW9ZQ2NKWkVEUThMN1FlS1NxRjhLdTU3Mll0dlVVZGxJQnN1SWxqTDV4UW5hN2Z1WTZIWlpMUkhtZVZod2lHd2hmSUg4M2xBa0Rub0h2WGNUUDlyd2VQMldOYWdkd3VxUWUxUThNQQ?oc=5",
+   "date": "2026-12-10T11:26:14+00:00",
+   "source": "EU-Startups",
+   "is_round": true,
+   "sectors": [
+    "Energy & AI infrastructure"
+   ]
+  },
+  {
+   "id": "4823a3ad2861",
+   "title": "Oolka raises $45 million Series B to scale the personal finance AI agent for a billion Indians",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYUgzanZIb3dTNEpBU2JLMHV6NTJMeXQ4T2U5QW5vTUFYYkVyUlRaZUM1QUwta0VTX2FmYzdJc2xFQVVMd1hPY093bmplWkJxUTZpUXd6UVpVMzcwU3BwaFdKaFkwcVFmM2lTb1hIUngwWjMxZ0hpYkFCZ1UtcldvS0dSaTBKQUVrY0ZRdHFnb3hxZkxTYTZVeTJpbDUxa0pVSGllY3MzdmNVSWs3VVRkS1FIZVN5UlB6N2JSNzVub1ROMGZKY1E0U21rREc?oc=5",
+   "date": "2026-12-10T08:59:38+00:00",
+   "source": "Passionate In Marketing",
+   "is_round": true,
+   "sectors": [
+    "Fintech"
+   ]
+  },
+  {
+   "id": "3eae59d936f3",
+   "title": "Manufacturing AI OS Startup JISHIN Raises USD 1.5M in Pre-SeriesA Funding to Develop DANYA OS",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CMWpNQXN1TjJzSE10SDVwckhmMmxIRmpKTlhPTjFleW40NGJqUGpGcjBabTU3SzRMQklqUzNtVGtiNTljX3c4ci1RNmRWTnhYbnNZ?oc=5",
+   "date": "2026-12-10T08:31:22+00:00",
+   "source": "Wowtale",
+   "is_round": false,
+   "sectors": [
+    "Robotics & Industrial"
+   ]
+  },
+  {
+   "id": "1ad45707ca83",
+   "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+   "link": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+   "date": "2026-12-10T03:42:22+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "b11a001ae053",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "date": "2026-12-10T02:00:00+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
   {
    "id": "ab8c8587dd48",
    "title": "Vibe coding startup Hercules raises $41M in funding",
@@ -7593,8 +8126,31 @@
    ]
   },
   {
+   "id": "dd5586d79d13",
+   "title": "Amca Lands $960M Series C to Join AI Design With Physical Testing",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWVyaVNDNDBQM3Q4dDQtWjYzekFvR05keWpxNG8yNGpQeU5xYjdJc0F3WlY5aHhuMXVSUzgxMjZYRS0xMFRBSW1GZjNsb2JhMk1ZS3dwNmlIZkZtNzh6VjZNcXhfQnRfSWVWLU12OFZhbm5SUFNzd0dMbkRPNThmM0FpcHVVdUt5U2FzbDVXdw?oc=5",
+   "date": "2026-12-09T23:00:03+00:00",
+   "source": "Unite.AI",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
    "id": "f740bd16c34d",
    "title": "Amca raises $960M to modernize aerospace and defense part manufacturing with AI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkpUVUdaNy1yUHR4RTR6elJIbElwRDRQRlZnQ1FoSG93amRHcXVyT1ZtTlNnMU9DcDJSU05rVzFINkFOYTBmc0FFbFVMRjFfbW05eFctcUpTdmFqT1Z6TlJnUS1rdVVuZHE3ZW5JQ3o1MkZFM3BDZk1LdU9iYmd5M01oem5ZM3Nsc210TkVTMDVKNVdabnBYa00xQUg0SGJxZkhWc1V5OE80Vm8?oc=5",
+   "date": "2026-12-09T22:40:00+00:00",
+   "source": "The Business Journals",
+   "is_round": true,
+   "sectors": [
+    "Legal & Gov",
+    "Robotics & Industrial"
+   ]
+  },
+  {
+   "id": "114dcb9715c7",
+   "title": "Amca raises $960M to modernize aerospace and defense part manufacturing with AI - L.A. Business First",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkpUVUdaNy1yUHR4RTR6elJIbElwRDRQRlZnQ1FoSG93amRHcXVyT1ZtTlNnMU9DcDJSU05rVzFINkFOYTBmc0FFbFVMRjFfbW05eFctcUpTdmFqT1Z6TlJnUS1rdVVuZHE3ZW5JQ3o1MkZFM3BDZk1LdU9iYmd5M01oem5ZM3Nsc210TkVTMDVKNVdabnBYa00xQUg0SGJxZkhWc1V5OE80Vm8?oc=5",
    "date": "2026-12-09T22:40:00+00:00",
    "source": "The Business Journals",
@@ -7635,6 +8191,17 @@
    "is_round": false,
    "sectors": [
     "Horizontal AI"
+   ]
+  },
+  {
+   "id": "006fcaae9e03",
+   "title": "World Mechanics startup raises $30 million for AI research for robots — TechCrunch",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVlqOFZ2ckk2bHNHTW0wU19DMm1ic3F4ZEtYMHNTWFdteWZPV3RCU190SHZaMURNdWVRMHBJSVA5ZW5UWHF6eWhqcHZJVXNSMi05RW1Vb2p5VGQyTEF1QUt4VDAwbDFOZmRyRDZlSWF2Q0JTWDZtSzV4R0dDVXdxN2xJaG45aTJleUNCb3NQdVRXemRXMUtUbzJrcFRjRTB4VXZXSkxhYzJQX2VwMVd1aEUtQTB6OVJy?oc=5",
+   "date": "2026-12-09T21:29:24+00:00",
+   "source": "UA.NEWS",
+   "is_round": false,
+   "sectors": [
+    "Robotics & Industrial"
    ]
   },
   {
@@ -7743,6 +8310,17 @@
    "date": "2026-12-09T19:00:00+00:00",
    "source": "TechCrunch AI",
    "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "939767a1e7f1",
+   "title": "Fig founder's Hercules raises $41M to build business software with AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV3BfVDBwZG14aVlrQmpScEtLc2NCWlduU1VhdDdYUXdhTUtsMEZOVUxYSUYwV2ZSMGhoaG1aWUxJVXloUjl0bjNfMjYxQkxidmd1OVFKaHZ6aU5Scl92QVdacGhuZHVCeHFnMHpOZzVEVUpnNERKdzhGTE1MbUZOUE00bng4ZTNZOHVkRHRaU3FKQQ?oc=5",
+   "date": "2026-12-09T18:07:08+00:00",
+   "source": "MLQ.ai",
+   "is_round": true,
    "sectors": [
     "Horizontal AI"
    ]
@@ -8257,6 +8835,17 @@
    ]
   },
   {
+   "id": "1d189dd31c45",
+   "title": "Robotics data startup Mecka raises $126 million at a $1.4 billion valuation",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcE1FMjJDQzJKWTNQcFc4c3RneWNPSmdocEZJX1VWX2s4TmZkYTFiMWZOQUlrWTNDQndYMkZXWWxRSGVCcWFtNmtxSEhQTXJjOF83WUg3ek1fZGNYd3BkWndhc1kxRFl3d091cHlpWnhrN3BCTnN5U2hHT2pIZmpuUXhxUlpvdVJKNUhpaU5OQzF0MWxVeEY2TXYyYl81OG5BWjNnQ1FXY2xpb2RKbEdCSzlNRQ?oc=5",
+   "date": "2026-12-08T23:52:07+00:00",
+   "source": "MLQ.ai",
+   "is_round": true,
+   "sectors": [
+    "Robotics & Industrial"
+   ]
+  },
+  {
    "id": "a5fdd0099fbe",
    "title": "Google’s Nano Banana 3 image model launches with more precise editing tools",
    "link": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/",
@@ -8276,6 +8865,17 @@
    "is_round": false,
    "sectors": [
     "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "8024a2c11b14",
+   "title": "Concept raises $18M from a16z for an AI agent you onboard like a new hire",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHJ2UkZDOVhzYTVGRV9RTlVLRjQtTTNfVGlVQzRpRkZ0b3RuazlLSEo0NnM1djlDTXAyMXRCTVdIQTl6YWxYTFB3TEx5dUxfdVZtNUhLS0VuanBZRHJhM1VSa3Z6V1RsbVJIcGhkN1dEeFRDVmhkV0FMQzdWeXVTdEUyaHFlZVZGSHZWVFkwQ1QzNVRsTmhJaA?oc=5",
+   "date": "2026-12-08T22:37:07+00:00",
+   "source": "MLQ.ai",
+   "is_round": true,
+   "sectors": [
+    "Horizontal AI"
    ]
   },
   {
@@ -8669,549 +9269,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTVoa3lVMTZtMDdFQnJzVzE2eUJZZzJVTVAwMkYtaUx2bUstMkVVbUVOb2ktakpHTWUtQmV6ZDVpN1ZhZmMtOEFrVkVHeDJNbmFZTlJVZU1jekpyamQybUpzS2I1WFppQ1VlZE1LNWZTaS1DTHNySXB3NFRWSThSMkRDRjdUYUJfVGw5YUpTRFRfczdE?oc=5",
    "date": "2026-12-08T14:25:03+00:00",
    "source": "Unite.AI",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "2faaf55ec75b",
-   "title": "Reflexivity Raises $52 Million Series C Led by LSEG to Scale AI Investment Research",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4MUlEQzZGMnBKSlVwbWtqSlVKTTFRcHAzTVctN2oxZ0dFT0hBTGdSR0NucXVzV2c4OVR4b01Lbk5UTFRhZ2JSM0NIczZWNXN6c3RITG0xVmhxLUZQRGZoNi1xUjZUZXlBMTVJOWYxNlJhVmo0U1liY1J3NknSAXxBVV95cUxQODFJREM2RjJwSkpVcG1rakpVSk0xUXBwM01XLTdqMWdHRU9IQUxnUkdDbnF1c1dnODlUeG9NS25OVExUYWdiUjNDSHM2VjVzenN0SExtMVZocS1GUERmaDYtcVI2VGV5QTE1STlmMTZSYVZqNFNZYmNSdzZJ?oc=5",
-   "date": "2026-12-08T14:23:01+00:00",
-   "source": "Ventureburn",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "44bc372ab8e1",
-   "title": "Burro Raises $30 Million Series C to Expand Physical AI Across Agriculture and Industrial Markets",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWxxZDMtM3lpZERqQzlOVkNaajRUajMwYndDQ1UwZHZrVFpuN0luamNJUWlwbkpoSWZab2d0MWdadTFPRGFveDlIMk01QWdmSFl4MmVsUXlnRDUtQU1haHprTGVJT0J5VC11cG1LR1FJV1NFR3dGYWx0bmE5dDFDUkdaeHpBWmFJZzZTejQxMEstUHdFS1d0MkhFZ3ZDUC1KWUZzRGk0UGJDRWpRc09KTkFaZUE?oc=5",
-   "date": "2026-12-08T14:14:55+00:00",
-   "source": "The National Law Review",
-   "is_round": true,
-   "sectors": [
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "42cc77697455",
-   "title": "Agentic AI Compiler Hoid Raises $7.8M Seed to Cut the Gaps Between GPU Kernels",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hZWdRMGtHa2E4d2UxNXhPeUloS3c0aERpZFMyN1hBaWVJODY5MG5tOUNZNWpFLXM5UFVHWHVEdmFjamhXa21sT1NlMWplX1FqNDhj?oc=5",
-   "date": "2026-12-08T14:10:46+00:00",
-   "source": "Wowtale",
-   "is_round": true,
-   "sectors": [
-    "Future of Work",
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "bc65f8c38aed",
-   "title": "Inco AI raises $45M seed round to automate AI inference optimization at scale",
-   "link": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
-   "date": "2026-12-08T14:00:56+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": true,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "fbcb1384da02",
-   "title": "LeapXpert Communications Platform 4.0 brings AI agents into live client conversations",
-   "link": "https://siliconangle.com/2026/12/08/leapxpert-communications-platform-4-0-brings-ai-agents-into-live-client-conversations/",
-   "date": "2026-12-08T14:00:52+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": false,
-   "sectors": [
-    "Consumer"
-   ]
-  },
-  {
-   "id": "8f5d8e2ff5c1",
-   "title": "Crystil raises $6M to tie enterprise AI spend to the teams and customers behind it",
-   "link": "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
-   "date": "2026-12-08T14:00:36+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": true,
-   "sectors": [
-    "Sales & Marketing"
-   ]
-  },
-  {
-   "id": "55c41493ef65",
-   "title": "Diagrid brings durable execution to AI agents on Amazon Bedrock AgentCore Runtime",
-   "link": "https://siliconangle.com/2026/12/08/diagrid-brings-durable-execution-to-ai-agents-on-amazon-bedrock-agentcore-runtime/",
-   "date": "2026-12-08T14:00:23+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": false,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "f2085e6f97ce",
-   "title": "Red Hat expands AI platform to govern autonomous agents and distributed inference",
-   "link": "https://siliconangle.com/2026/12/08/red-hat-expands-ai-platform-to-govern-autonomous-agents-and-distributed-inference/",
-   "date": "2026-12-08T14:00:10+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": false,
-   "sectors": [
-    "Dev Tools & Infra",
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "a0b8e283bf1c",
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "date": "2026-12-08T14:00:00+00:00",
-   "source": "TechCrunch AI",
-   "is_round": true,
-   "sectors": [
-    "Consumer"
-   ]
-  },
-  {
-   "id": "1473b92fbe25",
-   "title": "Bites Raises $6 Million to Expand AI-Assisted Food Ordering",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xNS1LRlFxb2NNTEZaZzBja21zUklYUjJWbHVqNkJCSkk4alRlWlYzSS1DOEJOUDl3Qnk1Ym1pelhnaHMteTR5c0pHeVdPSG9rcU5CcTFXWFpITWoxN1c4LVFRdGZOWGFkb2h3dzJ3?oc=5",
-   "date": "2026-12-08T14:00:00+00:00",
-   "source": "Unite.AI",
-   "is_round": true,
-   "sectors": [
-    "Consumer"
-   ]
-  },
-  {
-   "id": "e1ff45c7fb8d",
-   "title": "Burro raises $30 million in Series C funding to expand physical AI across agriculture, industrial markets",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjVral9kenplR2Q3ZFl0Nzh1UUNPMDA0ZDFFTGk2NlduelBlOVRjU0xzaHl1VlJuWXVPVUU2QlpueF82YTg0R09ndmlYTlRnNGZIYk11X015UnZhOFBST1ZLQ3pCRDZYbmw1QUU0NnF5ejQxRGJnYXFKV0xjVjhRQjhpMTZ6R1BkeDBmX3BOVTYzQXlJQXUxbVFPclBiTVdNVHZlcWJfdS1XSDFjSHRmc21FYUZkMEU?oc=5",
-   "date": "2026-12-08T14:00:00+00:00",
-   "source": "Greenhouse Management",
-   "is_round": true,
-   "sectors": [
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "bf73091d66f3",
-   "title": "Ceres Raises $65 Million Series A For An AI Chip That Computes With Light",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlh1NnJ0WG9OYnZIR01iNWJMLTB1NldpVUduVkxwZnF2NTBRXzhOTWJYTnRlZW5TTU9POWgtdG9RX1hmeGtweGdoa0hzNmZKMzRmYUZudEJWR01OWXZ0LUMzQnZ3Z3BXejRzcGpfemFGODk1WWFPQUpJeW1MXzJLMVlUVkNldFlodFM4ZUU4TEpCZWJhbkI3UGc2LURHblZJX21yR20xNHZ6bHhISlRPN3ZST2xWOEh6ZVdfNUMzcmFzTmpYRDZ3OGhn?oc=5",
-   "date": "2026-12-08T14:00:00+00:00",
-   "source": "Forbes",
-   "is_round": true,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "6f1514e8eb7b",
-   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTVDS0JjTUVGTGhfeTNjMXhRNktYN3dMd1FsNlJ2aWRBTXpDRGg1Y0ttZThNT3QzbmtVZnFId1hON255OGpYT01SYUVMRERibHo1VEtWbGNyZGdHU3VmNzZMSkp3R2ZoaDd2X1FCYkxUYmJUSkNKeGR4Q3BsX2lwOFFFUjFJcFlDbHVPN0VCMTdRS1VFNFdGX0lLZm9aOURPeHd2a0I2VEU2aDEwd2c?oc=5",
-   "date": "2026-12-08T14:00:00+00:00",
-   "source": "TechCrunch",
-   "is_round": true,
-   "sectors": [
-    "Consumer"
-   ]
-  },
-  {
-   "id": "26e9d3d3a611",
-   "title": "Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm56LWN6QW1vY1FKeXE0Z0pKWG5UdllqVW1jcDRMTW9DaTZaTnUtRm1kSGRhOXJOM3Z1elZyT3pvVThsdktXdTdiMnRnQ29NQWhYSjhDWWJrQk1fNUtQLUZXaHBFMTVteWRPaDZfUVRoMHNYVkJDVy1vcm9UdnVqZDItQU1aa2xYUU9JNlJVZw?oc=5",
-   "date": "2026-12-08T13:54:05+00:00",
-   "source": "Unite.AI",
-   "is_round": true,
-   "sectors": [
-    "Future of Work",
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "ef5893bc7a96",
-   "title": "Obin AI raises funding for AI agents at financial institutions",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHUxaHVLeTUzOHd5bVRTaWhmWUxIb3R2TUNPN2puV2hrVFp1akxVM0cyb2xnNmEyTldxNjkxOG5EY3JSNnZLdWRtQVBsQm1wM1haQ2hFNHJZa0dYQU8zOHh4d0QxSEZDbFRjTXd6VEU5cnZRdXBBZGdjTVoxYVZqX252blBQelJmS3lFWElLTV93UQ?oc=5",
-   "date": "2026-12-08T13:03:14+00:00",
-   "source": "Axios",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "181bfa9167c5",
-   "title": "Transfer Technology Raises $30 Million To Scale Industrial Physical AI Agent",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUhvaFVYanl4T29JZWhibWY4RFVhM3cza0w3cmhfS1RablpYZW1EdFNBRk5tQnpRTGI3blNXNFE0OWpKYnhxd3FSallsYXpYdzlONDExbGRzallWVU9pRWNQcm5yeTlaYUtzMHUwUVRPUUVxX2lNZThDblFDWDlxZGt2WGhET190MVVJ0gGLAUFVX3lxTFB5SG9oVVhqeXhPb0llaGJtZjhEVWEzdzNrTDdyaF9LVFpuWlhlbUR0U0FGTm1CelFMYjduU1c0UTQ5akpieHF3cVJqWWxhelh3OU40MTFsZHNqWVZVT2lFY1BybnJ5OVphS3MwdTBRVE9RRXFfaU1lOENuUUNYOXFka3ZYaERPX3QxVUk?oc=5",
-   "date": "2026-12-08T12:51:47+00:00",
-   "source": "Ventureburn",
-   "is_round": true,
-   "sectors": [
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "5903f13fdd37",
-   "title": "Inco AI Raises $45 Million in Seed Round",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDVrdDNjdGhGNGQxWExpOUI1TjFSNDFvTWNSTWtxOXB2akFNZlNDaVlzVTgyYmhiUmlBNklYeFEzQjZEdDZkNDJMYzNOcDVvSVdNeHRDQkhYZG9kd01iM0l5ZVA2MFI3RXd3ckhwSUhLTmZ5UlBsc2ZlanNVVU5YSko0OUpxWTBWYWxHZE43Ylk3Q0xPLTYycW5fbVAzT0JGaWxsbA?oc=5",
-   "date": "2026-12-08T12:46:12+00:00",
-   "source": "TradingView",
-   "is_round": true,
-   "sectors": [
-    "Fintech"
-   ]
-  },
-  {
-   "id": "4c848e7177de",
-   "title": "Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as Investors Concentrate on the Next Wave of Security and AI",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSVB4UGxRM0UzeHZfazY0eElQNEYwRDBaeXl3MWlZZUpqTkVZdzZIUU5mem56Y0VtR20yR0RvTzEzVVdfRVR3M1dpdVlfalNsSU51eW51TzlaX1ZiTE5NUFJ1aUJjZk1yUDlwU0dpczMzWEVZMjE1V2h5VjZIMUZ3SHRreTFwN0ZVS0hrZTJSTHp5VlJPWlpYam5nN3MzTkp1aHBYdjAtNFVOWVRWRy12RkVrMmhRbFd0c3gwRjhiNURybW9Qb01QN3FGUG5EZ1NlT2hCeWZaV2FaNzViMjVQUjV2QTlWU2lwTHhHN09qM3BVaGxQX1ItMVJQUG1HdGd1ZVMtaDVfdXpxcnN0a0NaaGJXMS1rbEMtemfSAZ8CQVVfeXFMTWVsVkVKME1nTFFCYXBFNXd5dFkyVENZVVN3VEdjOXZud2JHUjRoTE56M3ZLNFNvOGdsbEFkM09FeXpydTFCUi01VU5mWlZqdGF3OEhxWm9TN1NLamIwUzJmVTN2c1AwekE3SkpEYVh3OWdvWVFRd1JiT0ZBa0FvUjAyZUMycFJrWi1mOHlmbGhhUjZiejE4MmhWbFZycHRvUThkbTVOM3pJdjN4eTRTb0VJTk1mdnJLUzRlbTR4X2VNdnBfM2U2dm5vazZWd29mUm43WmtWeU9aTF9WVTdJemEzeElaWUswMHZZWGNmMzhCUl95WXhoaEVQZHdPb0VCMUhwcG1LalBtNFpDTVRERnl3eEswYXNsdFY3dkI4djQ?oc=5",
-   "date": "2026-12-08T12:18:46+00:00",
-   "source": "The Manila Times",
-   "is_round": true,
-   "sectors": [
-    "Security"
-   ]
-  },
-  {
-   "id": "230977d5c632",
-   "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
-   "link": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
-   "date": "2026-12-08T12:00:07+00:00",
-   "source": "Crunchbase News",
-   "is_round": false,
-   "sectors": [
-    "Future of Work"
-   ]
-  },
-  {
-   "id": "644505ae9a5d",
-   "title": "AI safety startup White Circle raises $60M at a $500M valuation",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWF9JM3RIcXphOTgxWFhxNzY0aUY4cWRkamw4TkxOSE0wYV9vTWdERFpZVFZnZzVvcHVYbWQxZ3BUUjk4dkFKMG9QMWdFSGFuZHlhckFjLUxLZktQMjNMRUEyOXowaThxQkNjSXJWZThmQ190eGd4ZTVWWXVsaFk5MUw1MU1LaGUzY1E?oc=5",
-   "date": "2026-12-08T11:47:07+00:00",
-   "source": "MLQ.ai",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "0415bb60e900",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "date": "2026-12-08T11:00:00+00:00",
-   "source": "TechCrunch AI",
-   "is_round": false,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "fff57ef656a1",
-   "title": "AI Agent Startup Viktor Raises $100 Million Series B at a $2 Billion Valuation",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNDBqZ0FzZ0RZX0tFZ2VXUW5iNFJPV1U1cFlVemNWOVNHNERyc1NpZFhRclI0dHhhODA2dXRfOGkzalVaZm5XZzF6dERraVBCLW1lYVZYS1VDeWFMaFk0aC05SVRQZmZsS1R2NURsWGxqaDZNd19qa1p0T3B3QlN1RG5uZE5vQ3d3TE1zMllCV2tWR2hURkJESDVNTVB3c01oNlN3emk4c1A2cWdubW9VV2s4R3VSRHYxeHRPdTU5VTcybXR2ckkw?oc=5",
-   "date": "2026-12-08T10:56:00+00:00",
-   "source": "AiThority",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "59f86008ece7",
-   "title": "Hong Kong's Innox AI raises $5M Series A for business automation",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUFlpM3cwem5hUDdoTmdBUUlNdzRqMVB4QzRLWTR0aV80NV91blVaZjZTNWhhY3NWTG9kSjExaXE5SVE2MEdld1NVNUNyRkpmeVczamUtbVliM1VGRk92YzRlQzJ4TlFHQ01vWmFGWTFWSjdYOVJqZGl6TnBsTEZGRkwzZ051bUM3cjU4RVlqb1pjZ1FxeXpIYktmYmhuUQ?oc=5",
-   "date": "2026-12-08T10:47:24+00:00",
-   "source": "Dealroom",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "6c5cb27c0b2b",
-   "title": "Vietnamese AI startup AI Hay raises total funding to over $26 million",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclVBWG16LTNpdk5Ub05YWXpmRGRTWk9aWDM0Y1NHN1dPd2JHb0djZEtDNGVaZjVMZ002N0dDcmJ5TDdzbGN6S2w3ZnJUc3BrR1M1NlhlMm13U1RxT0VpVWdGcGtmOWZvY3lMTktBekJGZlVlcUhodUotTm96QnpPVW5DWFNmUkxtSUtuWWIxc0hnRjFjUEo3VUR3bzlLTlkwRTNNMFpUTWlQUQ?oc=5",
-   "date": "2026-12-08T10:37:00+00:00",
-   "source": "Báo VietNamNet",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "e81f394febeb",
-   "title": "Vietnamese AI startup raises total funding to over $26 million",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclVBWG16LTNpdk5Ub05YWXpmRGRTWk9aWDM0Y1NHN1dPd2JHb0djZEtDNGVaZjVMZ002N0dDcmJ5TDdzbGN6S2w3ZnJUc3BrR1M1NlhlMm13U1RxT0VpVWdGcGtmOWZvY3lMTktBekJGZlVlcUhodUotTm96QnpPVW5DWFNmUkxtSUtuWWIxc0hnRjFjUEo3VUR3bzlLTlkwRTNNMFpUTWlQUQ?oc=5",
-   "date": "2026-12-08T10:37:00+00:00",
-   "source": "Báo VietNamNet",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "52397de6f8cf",
-   "title": "Apptor raises $5.5M seed to put AI agents in charge of customer outreach",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWi1GWWxiUnQyMHA4VExSSjZveU05VVRTMTBXS3BEY3R1aEQ4U1M5ZW1uU2hFZGpuRkN0X3dROGNRTFJjSkpVNTdRLXdGTlNJaUVSX2VkbUxNeUg1QjdVQVY1N2Q5WFV1cy1lbEtxWkhOUVl5RTRiUEdudU9KN0dhYUQxeERTODV6Z1JTMmRrM3UxUENYNHJ5dm5oZkoxV3lMb1hXRkFqMEc?oc=5",
-   "date": "2026-12-08T09:44:57+00:00",
-   "source": "Dealroom",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "422d7a2476a5",
-   "title": "Reflexivity Raises $52M Series C to Scale AI Investment Research",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3VFQzJnTXFyTEpiUWdoM3BiRDBBS0VhT0MxVnRJYkhOeFhCWkRzbUNOYlF5UTVPUC1hTjA1RmRpQkZleUd1bGlSQk53eFdIa1ZyQnpEUUtZblRnbjMzZGtsdE54b1F6NmdaX0VQaEZKc0wzQnRhcWxhZVktNmN2b1UxRUloWXpHR2plQ3Fn?oc=5",
-   "date": "2026-12-08T09:14:02+00:00",
-   "source": "Unite.AI",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "2b93163d086b",
-   "title": "Apptor raises $7 million to build AI agents that decide how brands interact with every customer",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LM3hDVDBpZlFkWnVLRlRyNTZ4YU0wUE1LakhlTlpmWlUzYUN0U184ZVJyS3RGQUVxWGZRQzBxeGl5RU9iRXhhWW1zRTV6UFJRQS1TU2UtNTNYOHI1UWxoTHdNcFNzNGFL?oc=5",
-   "date": "2026-12-08T09:07:00+00:00",
-   "source": "CTech",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "3c79901979cf",
-   "title": "CLARC AI raises $351K pre-seed from MGS Ventures for industrial AI",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3pMRVhDVTFxSE85a09vSXV6cXEyOXNmZWdsTUs5VHRWZjh1UVVqdVRodEtqc1lTOFpJTHUxUS16YnNsYUt1N08ySzJQSWlGRlZQcHpKcXNBQzFldUg1aEJLMG95UkV1WjlIbjV6Vnl0WVdwZmZMZmZ3U0JmQVhFenl6TGdtMThQWmd1SXlnUE5KVmVsU2F0RV84dURnN3g5?oc=5",
-   "date": "2026-12-08T07:17:59+00:00",
-   "source": "Dealroom",
-   "is_round": true,
-   "sectors": [
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "057748f3a398",
-   "title": "Donna secures $12M Series A to expand its AI-powered field sales platform globally",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWm5zNjFvTDBCYnZEUTVpVXNLMFpST3JuNkJ6WHJzTFdnc2dYdHFmaVJtZnJlT2dZa2ZFckdrMDQ0TkstX05hblVFVWN0WnU4eFVZMEZDbnhBOVRPa3QtUlMtTUJfRTVTX2x2LUFxbTdhUlQyaWtSckVrOUtTVnBMNjlHc1I0Q1hNNmNLSXhSXzFJWjhVMy1JT1pGYlBYRlF1Xzg4Z1JOWVZsZ1Ixd0E?oc=5",
-   "date": "2026-12-08T07:07:50+00:00",
-   "source": "Tech.eu",
-   "is_round": true,
-   "sectors": [
-    "Sales & Marketing"
-   ]
-  },
-  {
-   "id": "1057c40523f7",
-   "title": "Paris-based Dotfile raises €11.04 million to scale AI-powered compliance and expand into the US",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmlpZS1JVEFMUjdWcU5iV0w4YVh6SHBCMnpFY1dkZ2FTamVDWEJTVlBXQTJqSERGVGVUdGZ0aHpqdXlpQy1XeFFnanBVRUJZUHRYeXFoLVc2Z3J4Y2tFb1otRkNaNUtwT3ZxbXhMSzhQQW5odlo2Nm5NT0RiVTZGc25EMVlZenNTR2piOWpVaGlPcFg1TlBBdUZjMWN2bGx1bWtHLUN6eVMwS3FuTVJ1ZGtHeHpjbTVaQ2ZCeWJybkI1SkJJUm9lS2s4Vko?oc=5",
-   "date": "2026-12-08T07:00:16+00:00",
-   "source": "EU-Startups",
-   "is_round": true,
-   "sectors": [
-    "Security"
-   ]
-  },
-  {
-   "id": "db3e05f636e8",
-   "title": "PoliPoli Raises $4.37M Series B to Build AI-Powered Policy Infrastructure",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zWjZtVXRYODR2MThNYXhGdjhleG0tMFZ2YTl3Z3BZME1EZG1jdEk2OE1yTm5JaGFfejhwU21vWlFTMEZpOHhoYmFMQ2ZGTjMzcFgwY2lrN3JkR1RadEZVS3hRNmtPUdIBZkFVX3lxTE8zWjZtVXRYODR2MThNYXhGdjhleG0tMFZ2YTl3Z3BZME1EZG1jdEk2OE1yTm5JaGFfejhwU21vWlFTMEZpOHhoYmFMQ2ZGTjMzcFgwY2lrN3JkR1RadEZVS3hRNmtPUQ?oc=5",
-   "date": "2026-12-08T06:24:22+00:00",
-   "source": "Ventureburn",
-   "is_round": true,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "728a136e87dd",
-   "title": "Arondite Raises $30M to Expand AI Defence Platform Across Europe",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTc4a2RYRHRVOVpBYTdSU0NzOG5XRHc4NFk2T0JuVXZvVkhCMVoxY01TOERTYTJqclc0emhXRmxRSUlCS1R1QVBOcWlObFlKTDZDZ2t2WFllNlNJNXFERlk0TDN6dmh0S0FpNHk1NTN2a2NHUG5pS3JDMENyUzBOOHUtUUbSAYQBQVVfeXFMUFE3OGtkWER0VTlaQWE3UlNDczhuV0R3ODRZNk9CblV2b1ZIQjFaMWNNUzhEU2EyanJXNHpoV0ZsUUlJQktUdUFQTnFpTmxZSkw2Q2drdlhZZTZTSTVxREZZNEwzenZodEtBaTR5NTUzdmtjR1BuaUtyQzBDclMwTjh1LVFG?oc=5",
-   "date": "2026-12-08T04:47:41+00:00",
-   "source": "Ventureburn",
-   "is_round": true,
-   "sectors": [
-    "Legal & Gov"
-   ]
-  },
-  {
-   "id": "b81989eb0576",
-   "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
-   "link": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
-   "date": "2026-12-08T01:49:28+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "8f0fb80e5dbd",
-   "title": "Vietnam’s AI Hay raises fresh funds",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xWGJmWTc2dlRJTnNBSmQ0c0x2dTBoR0xNM3U4NC02Ui1Lb1JEOGdnUXpJSkVCZWg1bE5NQ2xuanY0NFlVNXRMSjZycmdibzROZ3hodDFBVWMtaUo5eDg5RXJaTnlhU05xdzI4OTBsU1Z0OW8?oc=5",
-   "date": "2026-12-08T00:00:00+00:00",
-   "source": "BackScoop",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "0323e12b682b",
-   "title": "AI employee startup Viktor raises $100M at a $2B valuation",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rWXJkYXRaRWpES2otdnN5dlh1RkxmMFB1WHpHckRVQmZ3Q2lXSkVLUWdJZWlOZlpWOW9UZVdmeE1aX0ZSWDhlZEpFQkdOOExLOExMNnFKUTRveFdzMkg0aHl3WW80ejZ1NVo0cA?oc=5",
-   "date": "2026-12-07T23:44:31+00:00",
-   "source": "Crypto Briefing",
-   "is_round": true,
-   "sectors": [
-    "Future of Work"
-   ]
-  },
-  {
-   "id": "a29f2430ada4",
-   "title": "Outset raises $80M Series C: what AI-moderated interviews and digital twins mean for research teams",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelY4YUdQSHZzV2wwYi1naU5YR2ZvelJORGhxTlV3XzY3VFY1WlJaV0UyMmxRUW1ub3JTTmpRdklRcjl6UHZONW4ybjZzZm1kY3VSMjllNEt2UlhLbU5XODdfN1R3WnhuOGhmZUNVanVxeElnWGVVdVBDTVJrYUtQeVJXemxfRWFIYktz?oc=5",
-   "date": "2026-12-07T23:26:58+00:00",
-   "source": "OpenTools",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "6f4d518ec5f8",
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "date": "2026-12-07T23:21:34+00:00",
-   "source": "TechCrunch AI",
-   "is_round": false,
-   "sectors": [
-    "Security",
-    "Consumer"
-   ]
-  },
-  {
-   "id": "0a67dbe3c8d5",
-   "title": "AI employee startup Viktor bags $100M in fresh funding",
-   "link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
-   "date": "2026-12-07T23:15:33+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": true,
-   "sectors": [
-    "Future of Work"
-   ]
-  },
-  {
-   "id": "986bf3ee0035",
-   "title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
-   "link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
-   "date": "2026-12-07T22:25:51+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": true,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "b61cb3d58c74",
-   "title": "Soket AI’s homegrown model push gets $4 million, Inc42 reports",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16WUpIV2R6Q2tCYkduMDZEMTQ4bUtwdHg3WVh6ejJGcjQxMU5XUnpUOVFpS2poSkVnYkNvQ1A1TGRvVzhI?oc=5",
-   "date": "2026-12-07T22:00:05+00:00",
-   "source": "Digg",
-   "is_round": false,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "7c9c871a7c52",
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "date": "2026-12-07T21:23:35+00:00",
-   "source": "TechCrunch AI",
-   "is_round": false,
-   "sectors": [
-    "Legal & Gov"
-   ]
-  },
-  {
-   "id": "5c42eadcbbba",
-   "title": "SpaceX, Tesla end merger talks after price disagreements, TSLA stock dives",
-   "link": "https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/",
-   "date": "2026-12-07T21:15:29+00:00",
-   "source": "SiliconANGLE AI",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "28f25ab863d3",
-   "title": "General Inference raises AUD $7.6 million seed round",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR05qOThKTUFDRTMzeDBYRmE5a2Y4QjAwYlVvYTI4ZzRUaHhFbzgwejJOTmxRVWVqZDZaT2ZmVjRabnliNkRfUjlFNHRFUTVqUzF1TXYwNm15OFJRQTB3NjljTTFGYmhoYkpLNjlvZTl0eE9lR3lOdjZhSEYwbUZnTXk4S3Z6ejA?oc=5",
-   "date": "2026-12-07T21:00:00+00:00",
-   "source": "IT Brief Australia",
-   "is_round": true,
-   "sectors": [
-    "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "47f377e788ca",
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "date": "2026-12-07T20:00:00+00:00",
-   "source": "TechCrunch AI",
-   "is_round": false,
-   "sectors": [
-    "Consumer"
-   ]
-  },
-  {
-   "id": "335da9f78f51",
-   "title": "AI video startup Higgsfield is nearing a valuation of about $15 billion",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0d2ZKQmFmZlV5eVJoNW1KdlJoMmRGcHFLc1AzNFhhSjE4Uk9jLVBPS3lLb2tvMzZZaGF3VXllb1ZfeG9XR2JUU3FjTWpyeHZUaHV4VDZINmJmMmVqSlMxUGY1SnNUckt6bFl1RmV0bHVFYzhtZVFTRG1R?oc=5",
-   "date": "2026-12-07T19:59:44+00:00",
-   "source": "Quartz",
-   "is_round": false,
-   "sectors": [
-    "Consumer"
-   ]
-  },
-  {
-   "id": "0ece554f7a69",
-   "title": "DatologyAI Raises $100M Series B at a $1B Valuation to Help Enterprises Own Their AI",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xUlVWcUNfb3BVZmVDRzdSZGluVW5JYm9DcjQ2Z1JENDdhMmEwNzJGM0lUVmJhUGlRRHZIRExCck9yTTQyNG9ZV3JyTklIbk5xRHZj?oc=5",
-   "date": "2026-12-07T18:59:19+00:00",
-   "source": "Wowtale",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "f0f7fbb0d35d",
-   "title": "Indian billionaire Shiv Nadar's HCLTech plans $500 million fund for AI startups",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWlIMU56eS1HdXdiTjZEX1FZYmZDejJxR191RVVZZjF6cExZcTdFbXFoaXBKMTllRVpGc0wybTFvX2JkZlBrejRRWGlhVTMyblNnM3hVeHpLVUtzcjZscVFBWGxkYVR2TC1aVWhzakJqY0E0bDhRNTIyZm44akt2Uk9OekFuS1JDSmtQbWVyX2YxZU5PNU1TRVhFbHpwbnpfeXZKU3BIX3ZJMG4yX1N3OU9FU1BxR0FmeEkzanpR?oc=5",
-   "date": "2026-12-07T18:49:50+00:00",
-   "source": "Billionaires.Africa",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "8c29662e285d",
-   "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
-   "date": "2026-12-07T17:24:21+00:00",
-   "source": "Sifted",
    "is_round": true,
    "sectors": [
     "Horizontal AI"

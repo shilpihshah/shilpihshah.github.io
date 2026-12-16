@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T05:01:16+00:00",
+ "generated_at": "2026-12-16T20:16:24+00:00",
  "window_days": 45,
  "sources": [
   {
    "source": "TechCrunch Venture",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "rounds": 2
   },
   {
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "rounds": 3
+   "rounds": 2
   },
   {
    "source": "Crunchbase News",
@@ -41,31 +41,51 @@
   },
   {
    "source": "Google News: AI Series A",
-   "ok": true,
-   "items": 71,
-   "rounds": 55
+   "ok": false,
+   "items": 0,
+   "rounds": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News: AI Series B",
-   "ok": true,
-   "items": 56,
-   "rounds": 28
+   "ok": false,
+   "items": 0,
+   "rounds": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News: AI seed round",
    "ok": false,
    "items": 0,
    "rounds": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Google News: AI Series C+",
-   "ok": true,
-   "items": 49,
-   "rounds": 42
+   "ok": false,
+   "items": 0,
+   "rounds": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "rounds": [
+  {
+   "id": "superdial|38",
+   "company": "SuperDial",
+   "stage": "Series B",
+   "amount_musd": 38.5,
+   "amount_approx": false,
+   "currency": "$",
+   "investors": "N47",
+   "sectors": [
+    "Health & Wellness"
+   ],
+   "date": "2026-12-16T13:00:51+00:00",
+   "title": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers",
+   "link": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+   "source": "SiliconANGLE AI",
+   "feed": "SiliconANGLE AI"
+  },
   {
    "id": "almightycampus|0",
    "company": "AlmightyCampus",
@@ -235,7 +255,8 @@
    "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
    "link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
    "source": "SiliconANGLE AI",
-   "feed": "SiliconANGLE AI"
+   "feed": "SiliconANGLE AI",
+   "also_reported_by": []
   },
   {
    "id": "freebuff|15",
@@ -7102,26 +7123,131 @@
    "source": "Dealroom",
    "feed": "Google News: AI Series C+",
    "also_reported_by": []
-  },
-  {
-   "id": "gamindo|2",
-   "company": "Gamindo",
-   "stage": "Undisclosed",
-   "amount_musd": 1.51,
-   "amount_approx": true,
-   "currency": "€",
-   "investors": null,
-   "sectors": [
-    "Future of Work"
-   ],
-   "date": "2026-11-01T09:32:46+00:00",
-   "title": "Gamindo raises €1.4 million to teach employees how to use AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlJIQkEySkJ0bTBOeC1uUUlUZ1lLMUM4QTFJelZvSm40dnVTSE1hbVhnYi1FaW54ZWlHRnFLUTlxck1JVVVxS25BMUlDNld1emFXWG9zM2JzYl9WS3h2WC1DSFdxanRlTzdkWXpLelprdVRrUEtEa2JLZ3Zpa2hpdXk3Z01QVW9aVnpwcUg0dHU2OGRZZUdv?oc=5",
-   "source": "Pasquale Pillitteri",
-   "feed": "Google News: AI seed round"
   }
  ],
  "news": [
+  {
+   "id": "609a51d5ace9",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "date": "2026-12-16T19:13:34+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Security"
+   ]
+  },
+  {
+   "id": "36130cf8574b",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "date": "2026-12-16T18:00:00+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Security"
+   ]
+  },
+  {
+   "id": "d95974631c3b",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "date": "2026-12-16T17:39:53+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "111355600d76",
+   "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+   "link": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+   "date": "2026-12-16T16:00:00+00:00",
+   "source": "VentureBeat",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra",
+    "Security"
+   ]
+  },
+  {
+   "id": "74b3ccc83030",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "date": "2026-12-16T15:54:58+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "f1be933559d8",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "date": "2026-12-16T15:34:04+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "d0431803ca7d",
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+   "date": "2026-12-16T15:15:05+00:00",
+   "source": "TechCrunch Venture",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "407ea2195b23",
+   "title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+   "link": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+   "date": "2026-12-16T15:00:25+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": false,
+   "sectors": [
+    "Dev Tools & Infra"
+   ]
+  },
+  {
+   "id": "f5dd5131b8aa",
+   "title": "100% or it isn’t governance: Inside the first McKnight Agent Trust Index Benchmark",
+   "link": "https://venturebeat.com/security/100-or-it-isnt-governance-inside-the-first-mcknight-agent-trust-index-benchmark",
+   "date": "2026-12-16T15:00:00+00:00",
+   "source": "VentureBeat",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "ca752afc227f",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "date": "2026-12-16T14:00:00+00:00",
+   "source": "TechCrunch AI",
+   "is_round": false,
+   "sectors": [
+    "Horizontal AI"
+   ]
+  },
+  {
+   "id": "ed919291333d",
+   "title": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers",
+   "link": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+   "date": "2026-12-16T13:00:51+00:00",
+   "source": "SiliconANGLE AI",
+   "is_round": true,
+   "sectors": [
+    "Health & Wellness"
+   ]
+  },
   {
    "id": "30ab6e1a30ac",
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -8661,128 +8787,6 @@
    "is_round": true,
    "sectors": [
     "Dev Tools & Infra"
-   ]
-  },
-  {
-   "id": "c6b882d90f1b",
-   "title": "Defense Physical AI Roundup: Carnegie Robotics Wins $605.7M US Army Contract as Auterion Raises $150M in Series C Funding",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb1QyZFFDRG5BVzY3cGlZX25LSm9wc19pWGpRN01OZVpzc2t3alE5RS1OYnZNRW8ydzNwYk9fUHZub1Myd0V4dUtHUXl0SmpBMDRxSlVhWXJQNW90ZFpZM0QtZERTV2ZSOHlER0xYYTVRN1gzMm1STnE0WDFtcXdqWThUTnNlajZMS0F2M3NQZ0JmQjM2YnVWalFNZlJxaUhoRVVyYWwtbG1OTHkwLXpJdXFVaWw3RW5JalRpZjdJNWc2R05oQ2pIN3BabXpSMGhYUHFrZjVhc2lFZDZvVnU5b0cwUF9ILVBRLWtSWA?oc=5",
-   "date": "2026-12-11T12:19:57+00:00",
-   "source": "AI Insider",
-   "is_round": false,
-   "sectors": [
-    "Legal & Gov",
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "7968dd50e220",
-   "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
-   "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
-   "date": "2026-12-11T12:00:38+00:00",
-   "source": "Crunchbase News",
-   "is_round": false,
-   "sectors": [
-    "Fintech"
-   ]
-  },
-  {
-   "id": "04ad19a8ca9d",
-   "title": "Oolka Raises $45 Million Series B to Expand AI-Powered Credit and Personal Finance Platform in India",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmxKbGpPd0N2RXEtSGRzaUh3Y3FmREF5VHBjVklieVZwa3JqWEhqQUFtbUlYamFqOWlWbFFPYmRJdm9XbXU5VWpTTHZzRl9lZnQyd25nei1vcXdNb3I2YjFPa1J2YVliR2Z1UTYyZHltdUFhMFh1T2Y3S2I4VS1BUGdhc2l2ZG9EVEs5ekREUDlKbnhkb3ZncUdhQ1F4UXRwRXgtaGVsVk5yR3BFZkxtdHBOQzNsVlBpWWdIUHFfVGlkTEU?oc=5",
-   "date": "2026-12-11T11:03:42+00:00",
-   "source": "NewsAffinity",
-   "is_round": true,
-   "sectors": [
-    "Fintech"
-   ]
-  },
-  {
-   "id": "dde8483c38b3",
-   "title": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
-   "date": "2026-12-11T10:17:10+00:00",
-   "source": "AI Insider",
-   "is_round": true,
-   "sectors": [
-    "Robotics & Industrial"
-   ]
-  },
-  {
-   "id": "fdab64258cfa",
-   "title": "Oolka Raises $45 Million in Series B Funding to Accelerate AI-Driven Personal Finance Solutions",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMWs5ZktMNVhBR3d4WmQxU19vZ2JHUlMwZXU0VXAxUFhuRGNqd0hBampTQVQ2NDVLZGt3WXVXaWN2NUdITkhrUEMyOG55NW5LUkV2UkR1Z0x5MzZDSjhIUnBkZmloclpEbTVQTURmeFJYa3VQa0NMcE9wa1JGTTZzTnMzSkpWTDVaVzRXemticF9sMG04S3FWc09iZ2pfR29ibjY5YkVGVkxYNjUzR0hMak9UN1RWTjJUV0hCaU5yLW1RSTdBZEE?oc=5",
-   "date": "2026-12-11T10:09:01+00:00",
-   "source": "CXO Digitalpulse",
-   "is_round": true,
-   "sectors": [
-    "Fintech"
-   ]
-  },
-  {
-   "id": "05e3bc390c68",
-   "title": "AI financial startup Rogo raises $400 million Series E, valued $3.75B",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnljS0lQNjY5aXM0VnJyTklZREhlQ3plYnpEOUpFelFFQnVXb29GNjZwQlN1ZHRLRWpIX1Q1MGZYSWVTV0NnNTVTWksxMGdlM2tpQVYzOHlFcVpYTEtQRjNiOTY2X0JzODF4dTAtdnBwZ19uQ3d2c09WdVlQM05wYjJYU2ZnS2RmVDJ1akhEYUtxWE12c3A1azJNbThoSmVEYUxLMWtDb0U5eXpIMzd0Mi1Kaw?oc=5",
-   "date": "2026-12-11T08:41:16+00:00",
-   "source": "NewsBytes",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "5f0e36087c51",
-   "title": "Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tRi1CUHRYUnpBRDdMX0cyU3MtMUNNSU9ISVEtejBxTDZTSXN4Q1RTc29nb1doa0xDeTdnaWFCMHVWM3Vxa2x5dHNLZl80amxTcXpF?oc=5",
-   "date": "2026-12-11T08:09:27+00:00",
-   "source": "Wowtale",
-   "is_round": true,
-   "sectors": [
-    "Fintech"
-   ]
-  },
-  {
-   "id": "bbcdaed7267c",
-   "title": "Matters.AI Raises ₹115 Cr in Pre-Series A Round",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVc2MWctMm1xWURESnhpcEp0aEJ4VF8yamZicHhFREw0TkR0OWhwRHVLRHZlTGFaMzh4WS1OZUxJbEJ4U2p2MXNKX3B0TFZzX2thcjROVVBrOVZERGMwdmN4djhtdFM4TTdMcjJwaFNVVzd4a2xzOUVESW1yRXlJRk51emphWm5tVXRsOVFSM1YzLXVnTy1NSlF5MEZhYVdPMVlz?oc=5",
-   "date": "2026-12-11T08:00:00+00:00",
-   "source": "shattered.io",
-   "is_round": true,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "1239fa07993f",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "date": "2026-12-11T07:41:20+00:00",
-   "source": "TechCrunch AI",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "5a7d49c7b045",
-   "title": "DatologyAI Reaches $1B Valuation With $100M Series B",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTC1Na2hNNUYwOTZ4NGdwVVhrZkxDT0JtYmFOYk54UVhlaHk4YUx2Rk5GT3dBQ2QxT3FZNjlUaC1OZkt5UlVReTc1dHVIRWhOX2FxNnloVUQxUktRUk9PN1pyc0Qwd2k5WU1TSzQydWpaYURzUk5EUFdUS2ZYUEs1cWJwZG1fb19zRWwxSkxuMTBnQQ?oc=5",
-   "date": "2026-12-11T07:24:11+00:00",
-   "source": "AI Insider",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
-   ]
-  },
-  {
-   "id": "63f97efd9128",
-   "title": "Weekly Funding Roundup: AI Startups Raise US$1.18B; Exa Leads with US$500M Capital",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONm1DUlhBZUhHb1RWNnJ5Sy1ic3hkcWhBUWJTQUY3Mk93UDM4UkVsY2x0TFZPa19mNG1ndDNBVG5FQzFZN2Y0STdkRDh0eU8xY2tkZTRNV1BCbzBPX0N2Z0lYdVhma01GWHlUV3hEQ0QzMUNOLUhZdk5Hckt0R2Z6Tjd5Vk9aNC01NGJ1OGIwR3BjTmlxOHFWQm1DckRpcklaWDh2b0Rac1BvZUE3YXVTVExjNU8tODlxNFlj0gHIAUFVX3lxTFBnSjlVYlhQcFU1dktzanlDOVVqSklYN0xoSnNTa1hOX0JaVVdvRzRMLUc3eHltX0V2LXdYVXNWaXIxa1loQlVFdUtYQ21mRElmdE9IQTlHLUp4cEdKYkxNV1dUY05EU0Y0ZkNJRm1tck8xQzd6QXBIX2JUeVh3ZVlTX3lJd1ZGSG9sUlBtbzhDYWhoa1hqQ3dlOEo5OXJ3VVpWLWVub0hBamtza2JENzdNNm81aTlzWXY4ODJ0LVU0U1FSNTZ3SjI2?oc=5",
-   "date": "2026-12-11T07:15:00+00:00",
-   "source": "Analytics Insight",
-   "is_round": false,
-   "sectors": [
-    "Horizontal AI"
    ]
   }
  ],
